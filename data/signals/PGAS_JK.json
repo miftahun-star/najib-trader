@@ -1,49 +1,49 @@
 {
   "ticker": "PGAS.JK",
   "market": "IHSG",
-  "last_updated": "2026-11-30T12:43:55Z",
+  "last_updated": "2026-12-01T05:21:17Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
       "signal": "HOLD",
-      "score": 47.8,
-      "reason": "Neutral zone (47.8) | Candle: shooting_star (bearish)",
+      "score": 53.0,
+      "reason": "Neutral zone (53.0) | Candle: bullish_engulfing (bullish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 50.0,
-        "candle_pattern": 25.0,
+        "candle_pattern": 90.0,
         "bb_touch": 50.0,
-        "volume_climax": 65.0,
-        "sr_fib": 50.0
+        "volume_climax": 50.0,
+        "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 57.9309,
-        "stoch_k": 61.9527,
-        "stoch_d": 71.6534,
-        "macd": 38.2522,
-        "macd_signal": 39.0449,
-        "macd_hist": -0.7927,
-        "bb_upper": 1629.0312,
-        "bb_mid": 1501.5,
-        "bb_lower": 1373.9688,
-        "atr": 48.1074,
-        "ma50": 1420.9,
-        "ma200": 1613.8921,
-        "price": 1530.0,
-        "vol_ratio": 1.66,
+        "rsi": 62.7557,
+        "stoch_k": 62.0227,
+        "stoch_d": 66.2416,
+        "macd": 39.3144,
+        "macd_signal": 39.0988,
+        "macd_hist": 0.2156,
+        "bb_upper": 1615.7433,
+        "bb_mid": 1513.5,
+        "bb_lower": 1411.2567,
+        "atr": 48.5997,
+        "ma50": 1423.2,
+        "ma200": 1611.9162,
+        "price": 1570.0,
+        "vol_ratio": 0.5,
         "above_ma50": true,
         "above_ma200": false
       },
       "patterns": {
         "candle": {
-          "name": "shooting_star",
-          "direction": "bearish"
+          "name": "bullish_engulfing",
+          "direction": "bullish"
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
-        "near_support": true,
+        "near_support": false,
         "near_resistance": true,
         "in_fib_zone": false
       },
@@ -77,38 +77,38 @@
     },
     "weekly": {
       "signal": "HOLD",
-      "score": 43.5,
-      "reason": "Neutral zone (43.5) | Candle: shooting_star (bearish)",
+      "score": 46.5,
+      "reason": "Neutral zone (46.5)",
       "components": {
-        "rsi_stoch": 36.1,
+        "rsi_stoch": 32.4,
         "divergence": 50.0,
-        "candle_pattern": 25.0,
+        "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 51.7997,
-        "stoch_k": 91.1456,
-        "stoch_d": 89.5579,
-        "macd": -30.3841,
-        "macd_signal": -56.7766,
-        "macd_hist": 26.3925,
-        "bb_upper": 1644.6335,
-        "bb_mid": 1461.5,
-        "bb_lower": 1278.3665,
-        "atr": 108.3186,
-        "ma50": 1647.5489,
+        "rsi": 54.2542,
+        "stoch_k": 94.0441,
+        "stoch_d": 90.5241,
+        "macd": -27.1932,
+        "macd_signal": -56.1384,
+        "macd_hist": 28.9452,
+        "bb_upper": 1650.6138,
+        "bb_mid": 1463.5,
+        "bb_lower": 1276.3862,
+        "atr": 109.0332,
+        "ma50": 1648.3489,
         "ma200": NaN,
-        "price": 1530.0,
-        "vol_ratio": 0.35,
+        "price": 1570.0,
+        "vol_ratio": 0.44,
         "above_ma50": false,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": "shooting_star",
-          "direction": "bearish"
+          "name": null,
+          "direction": null
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
@@ -149,7 +149,7 @@
   },
   "yearly_trend": {
     "bias": "volatile",
-    "ma200_position": "below",
+    "ma200_position": "above",
     "structure": "expanding (HH+LL)",
     "description": "Long-term trend bias \u2014 not a reversal call"
   }
