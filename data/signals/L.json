@@ -1,48 +1,48 @@
 {
   "ticker": "L",
   "market": "US",
-  "last_updated": "2026-12-01T05:21:39Z",
+  "last_updated": "2026-12-02T12:48:48Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
       "signal": "HOLD",
-      "score": 47.0,
-      "reason": "Neutral zone (47.0) | Candle: bearish_engulfing (bearish)",
+      "score": 50.0,
+      "reason": "Neutral zone (50.0)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 50.0,
-        "candle_pattern": 10.0,
+        "candle_pattern": 50.0,
         "bb_touch": 50.0,
-        "volume_climax": 80.0,
+        "volume_climax": 50.0,
         "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 48.9355,
-        "stoch_k": 51.7299,
-        "stoch_d": 52.5702,
-        "macd": 0.17,
-        "macd_signal": 0.2587,
-        "macd_hist": -0.0887,
-        "bb_upper": 112.3301,
-        "bb_mid": 110.677,
-        "bb_lower": 109.0239,
-        "atr": 1.7272,
-        "ma50": 109.1413,
-        "ma200": 109.7454,
-        "price": 110.22,
-        "vol_ratio": 3.37,
-        "above_ma50": true,
-        "above_ma200": true
+        "rsi": 42.6,
+        "stoch_k": 32.3778,
+        "stoch_d": 46.7733,
+        "macd": 0.0257,
+        "macd_signal": 0.2121,
+        "macd_hist": -0.1864,
+        "bb_upper": 112.3587,
+        "bb_mid": 110.5601,
+        "bb_lower": 108.7616,
+        "atr": 1.7531,
+        "ma50": 109.1863,
+        "ma200": 109.7474,
+        "price": 108.94,
+        "vol_ratio": 1.39,
+        "above_ma50": false,
+        "above_ma200": false
       },
       "patterns": {
         "candle": {
-          "name": "bearish_engulfing",
-          "direction": "bearish"
+          "name": null,
+          "direction": null
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
         "bb_touch": "none",
-        "volume_climax": true,
+        "volume_climax": false,
         "near_support": true,
         "near_resistance": true,
         "in_fib_zone": false
@@ -59,7 +59,8 @@
         "trailing_k": 2.5
       },
       "support_levels": [
-        110.11,
+        108.19,
+        112.89,
         103.85
       ],
       "resistance_levels": [
@@ -78,38 +79,38 @@
     },
     "weekly": {
       "signal": "HOLD",
-      "score": 50.0,
-      "reason": "Neutral zone (50.0)",
+      "score": 44.0,
+      "reason": "Neutral zone (44.0) | Candle: bearish_engulfing (bearish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 50.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 50.9959,
-        "stoch_k": 60.8847,
-        "stoch_d": 59.8839,
-        "macd": 0.3724,
-        "macd_signal": 0.4029,
-        "macd_hist": -0.0304,
-        "bb_upper": 117.0282,
-        "bb_mid": 110.5224,
-        "bb_lower": 104.0167,
-        "atr": 3.9797,
-        "ma50": 109.066,
+        "rsi": 48.5833,
+        "stoch_k": 56.8686,
+        "stoch_d": 58.5452,
+        "macd": 0.2703,
+        "macd_signal": 0.3824,
+        "macd_hist": -0.1121,
+        "bb_upper": 117.0018,
+        "bb_mid": 110.4584,
+        "bb_lower": 103.9151,
+        "atr": 4.0769,
+        "ma50": 109.0404,
         "ma200": NaN,
-        "price": 110.22,
-        "vol_ratio": 0.79,
-        "above_ma50": true,
+        "price": 108.94,
+        "vol_ratio": 1.1,
+        "above_ma50": false,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "bearish_engulfing",
+          "direction": "bearish"
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
@@ -149,9 +150,9 @@
     }
   },
   "yearly_trend": {
-    "bias": "consolidating",
+    "bias": "bearish",
     "ma200_position": "above",
-    "structure": "contracting (LH+HL)",
+    "structure": "downtrend (LH+LL)",
     "description": "Long-term trend bias \u2014 not a reversal call"
   }
 }
