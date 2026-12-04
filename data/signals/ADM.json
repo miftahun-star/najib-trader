@@ -1,49 +1,49 @@
 {
   "ticker": "ADM",
   "market": "US",
-  "last_updated": "2026-12-04T13:45:22Z",
+  "last_updated": "2026-12-04T22:17:03Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
-      "signal": "WATCH",
-      "score": 63.0,
-      "reason": "Elevated score (63.0) but not at confirmed range low | Bullish divergence detected",
+      "signal": "HOLD",
+      "score": 54.0,
+      "reason": "Neutral zone (54.0) | Bullish divergence detected | Candle: bearish_engulfing (bearish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 90.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 70.0
+        "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 38.3432,
-        "stoch_k": 37.6471,
-        "stoch_d": 37.7113,
-        "macd": -2.2481,
-        "macd_signal": -2.582,
-        "macd_hist": 0.3339,
-        "bb_upper": 71.8478,
-        "bb_mid": 68.391,
-        "bb_lower": 64.9343,
-        "atr": 1.9035,
-        "ma50": 74.7661,
-        "ma200": 75.7065,
-        "price": 67.23,
-        "vol_ratio": 0.66,
+        "rsi": 35.0514,
+        "stoch_k": 30.557,
+        "stoch_d": 34.9883,
+        "macd": -2.2256,
+        "macd_signal": -2.5107,
+        "macd_hist": 0.2852,
+        "bb_upper": 71.7254,
+        "bb_mid": 68.1949,
+        "bb_lower": 64.6644,
+        "atr": 1.8733,
+        "ma50": 74.4611,
+        "ma200": 75.6992,
+        "price": 66.02,
+        "vol_ratio": 1.04,
         "above_ma50": false,
         "above_ma200": false
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "bearish_engulfing",
+          "direction": "bearish"
         },
         "bullish_divergence": true,
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
-        "near_support": true,
+        "near_support": false,
         "near_resistance": false,
         "in_fib_zone": false
       },
@@ -79,31 +79,31 @@
     },
     "weekly": {
       "signal": "WATCH",
-      "score": 38.8,
-      "reason": "Depressed score (38.8) but not at confirmed range high | Bearish divergence detected | Candle: bearish_engulfing (bearish)",
+      "score": 36.2,
+      "reason": "Depressed score (36.2) but not at confirmed range high | Bearish divergence detected | Candle: bearish_engulfing (bearish)",
       "components": {
-        "rsi_stoch": 62.8,
+        "rsi_stoch": 64.9,
         "divergence": 10.0,
         "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 65.0
+        "sr_fib": 45.0
       },
       "indicators": {
-        "rsi": 38.6316,
-        "stoch_k": 9.7381,
-        "stoch_d": 10.156,
-        "macd": -1.5581,
-        "macd_signal": 0.5597,
-        "macd_hist": -2.1177,
-        "bb_upper": 89.7353,
-        "bb_mid": 77.7169,
-        "bb_lower": 65.6986,
-        "atr": 4.91,
-        "ma50": 73.3476,
+        "rsi": 37.3967,
+        "stoch_k": 8.0488,
+        "stoch_d": 9.5929,
+        "macd": -1.6546,
+        "macd_signal": 0.5404,
+        "macd_hist": -2.1949,
+        "bb_upper": 89.907,
+        "bb_mid": 77.6564,
+        "bb_lower": 65.4059,
+        "atr": 4.9372,
+        "ma50": 73.3234,
         "ma200": NaN,
-        "price": 67.23,
-        "vol_ratio": 0.75,
+        "price": 66.02,
+        "vol_ratio": 0.96,
         "above_ma50": false,
         "above_ma200": null
       },
@@ -117,7 +117,7 @@
         "bb_touch": "none",
         "volume_climax": false,
         "near_support": false,
-        "near_resistance": false,
+        "near_resistance": true,
         "in_fib_zone": true
       },
       "trade_levels": {
@@ -153,9 +153,9 @@
     }
   },
   "yearly_trend": {
-    "bias": "bearish",
+    "bias": "consolidating",
     "ma200_position": "above",
-    "structure": "downtrend (LH+LL)",
+    "structure": "contracting (LH+HL)",
     "description": "Long-term trend bias \u2014 not a reversal call"
   }
 }
