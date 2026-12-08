@@ -1,36 +1,36 @@
 {
   "ticker": "OTIS",
   "market": "US",
-  "last_updated": "2026-12-07T12:28:07Z",
+  "last_updated": "2026-12-08T03:55:37Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
-      "signal": "WATCH",
-      "score": 37.0,
-      "reason": "Depressed score (37.0) but not at confirmed range high | Bearish divergence detected",
+      "signal": "HOLD",
+      "score": 40.0,
+      "reason": "Neutral zone (40.0) | Bearish divergence detected",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 10.0,
         "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 30.0
+        "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 61.6786,
-        "stoch_k": 73.213,
-        "stoch_d": 72.1455,
-        "macd": 1.3103,
-        "macd_signal": 1.4559,
-        "macd_hist": -0.1456,
-        "bb_upper": 79.8851,
-        "bb_mid": 77.8831,
-        "bb_lower": 75.8812,
-        "atr": 1.5799,
-        "ma50": 73.3019,
-        "ma200": 74.0745,
-        "price": 79.24,
-        "vol_ratio": 1.07,
+        "rsi": 53.778,
+        "stoch_k": 62.5514,
+        "stoch_d": 68.8201,
+        "macd": 1.1708,
+        "macd_signal": 1.3989,
+        "macd_hist": -0.2281,
+        "bb_upper": 79.8258,
+        "bb_mid": 77.8451,
+        "bb_lower": 75.8645,
+        "atr": 1.6313,
+        "ma50": 73.5456,
+        "ma200": 74.0081,
+        "price": 77.75,
+        "vol_ratio": 1.1,
         "above_ma50": true,
         "above_ma200": true
       },
@@ -44,7 +44,7 @@
         "bb_touch": "none",
         "volume_climax": false,
         "near_support": false,
-        "near_resistance": true,
+        "near_resistance": false,
         "in_fib_zone": false
       },
       "trade_levels": {
@@ -78,39 +78,39 @@
       }
     },
     "weekly": {
-      "signal": "HOLD",
-      "score": 43.3,
-      "reason": "Neutral zone (43.3)",
+      "signal": "WATCH",
+      "score": 38.7,
+      "reason": "Depressed score (38.7) but not at confirmed range high | Candle: evening_star (bearish)",
       "components": {
-        "rsi_stoch": 42.5,
+        "rsi_stoch": 38.5,
         "divergence": 50.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 15.0
+        "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 60.8683,
-        "stoch_k": 85.983,
-        "stoch_d": 83.1454,
-        "macd": 0.8448,
-        "macd_signal": -0.6904,
-        "macd_hist": 1.5352,
-        "bb_upper": 81.3825,
-        "bb_mid": 72.2087,
-        "bb_lower": 63.0349,
-        "atr": 3.6863,
-        "ma50": 76.3913,
+        "rsi": 57.1976,
+        "stoch_k": 89.2202,
+        "stoch_d": 85.9576,
+        "macd": 1.003,
+        "macd_signal": -0.351,
+        "macd_hist": 1.354,
+        "bb_upper": 82.0229,
+        "bb_mid": 72.5418,
+        "bb_lower": 63.0606,
+        "atr": 3.5873,
+        "ma50": 76.2327,
         "ma200": NaN,
-        "price": 79.24,
-        "vol_ratio": 0.84,
+        "price": 77.75,
+        "vol_ratio": 0.18,
         "above_ma50": true,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "evening_star",
+          "direction": "bearish"
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
@@ -118,7 +118,7 @@
         "volume_climax": false,
         "near_support": false,
         "near_resistance": true,
-        "in_fib_zone": true
+        "in_fib_zone": false
       },
       "trade_levels": {
         "entry": null,
