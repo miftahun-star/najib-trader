@@ -1,49 +1,49 @@
 {
   "ticker": "FLEX",
   "market": "US",
-  "last_updated": "2026-12-09T01:06:42Z",
+  "last_updated": "2026-12-09T15:48:27Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
       "signal": "WATCH",
-      "score": 63.0,
-      "reason": "Elevated score (63.0) but not at confirmed range low | Bullish divergence detected",
+      "score": 66.0,
+      "reason": "Elevated score (66.0) but not at confirmed range low | Bullish divergence detected | Candle: bullish_engulfing (bullish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 90.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 90.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 70.0
+        "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 41.8963,
-        "stoch_k": 60.0823,
-        "stoch_d": 74.6232,
-        "macd": -3.1797,
-        "macd_signal": -4.3375,
-        "macd_hist": 1.1578,
-        "bb_upper": 83.2113,
-        "bb_mid": 74.289,
-        "bb_lower": 65.3667,
-        "atr": 6.514,
-        "ma50": 87.9,
-        "ma200": 104.4237,
-        "price": 69.55,
-        "vol_ratio": 0.78,
+        "rsi": 44.1305,
+        "stoch_k": 41.505,
+        "stoch_d": 48.9124,
+        "macd": -3.2339,
+        "macd_signal": -3.9506,
+        "macd_hist": 0.7168,
+        "bb_upper": 82.5708,
+        "bb_mid": 73.65,
+        "bb_lower": 64.7292,
+        "atr": 5.9791,
+        "ma50": 86.1922,
+        "ma200": 104.49,
+        "price": 71.5,
+        "vol_ratio": 0.08,
         "above_ma50": false,
         "above_ma200": false
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "bullish_engulfing",
+          "direction": "bullish"
         },
         "bullish_divergence": true,
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
-        "near_support": true,
+        "near_support": false,
         "near_resistance": false,
         "in_fib_zone": false
       },
@@ -64,8 +64,8 @@
       ],
       "resistance_levels": [
         119.61,
-        130.9,
-        81.89
+        82.47,
+        130.51
       ],
       "fib_levels": {
         "0.0": 131.68,
@@ -79,31 +79,31 @@
     },
     "weekly": {
       "signal": "HOLD",
-      "score": 50.8,
-      "reason": "Neutral zone (50.8)",
+      "score": 47.6,
+      "reason": "Neutral zone (47.6)",
       "components": {
-        "rsi_stoch": 54.1,
+        "rsi_stoch": 52.8,
         "divergence": 50.0,
         "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 50.0
+        "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 37.4742,
-        "stoch_k": 16.6968,
-        "stoch_d": 12.9412,
-        "macd": -10.5824,
-        "macd_signal": -5.9366,
-        "macd_hist": -4.6457,
-        "bb_upper": 140.078,
-        "bb_mid": 97.246,
-        "bb_lower": 54.414,
-        "atr": 15.3359,
-        "ma50": 96.9676,
+        "rsi": 38.1884,
+        "stoch_k": 17.7639,
+        "stoch_d": 13.2969,
+        "macd": -10.4268,
+        "macd_signal": -5.9055,
+        "macd_hist": -4.5213,
+        "bb_upper": 139.9182,
+        "bb_mid": 97.3435,
+        "bb_lower": 54.7688,
+        "atr": 15.4209,
+        "ma50": 97.0066,
         "ma200": NaN,
-        "price": 69.55,
-        "vol_ratio": 0.18,
+        "price": 71.5,
+        "vol_ratio": 0.4,
         "above_ma50": false,
         "above_ma200": null
       },
@@ -116,7 +116,7 @@
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
-        "near_support": true,
+        "near_support": false,
         "near_resistance": true,
         "in_fib_zone": false
       },
@@ -153,7 +153,7 @@
   },
   "yearly_trend": {
     "bias": "volatile",
-    "ma200_position": "below",
+    "ma200_position": "above",
     "structure": "expanding (HH+LL)",
     "description": "Long-term trend bias \u2014 not a reversal call"
   }

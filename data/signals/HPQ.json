@@ -1,37 +1,37 @@
 {
   "ticker": "HPQ",
   "market": "US",
-  "last_updated": "2026-12-09T01:06:43Z",
+  "last_updated": "2026-12-09T15:48:28Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
       "signal": "WATCH",
-      "score": 62.2,
-      "reason": "Elevated score (62.2) but not at confirmed range low | Bullish divergence detected",
+      "score": 65.2,
+      "reason": "Elevated score (65.2) but not at confirmed range low | Bullish divergence detected",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 90.0,
         "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 65.0
+        "sr_fib": 85.0
       },
       "indicators": {
-        "rsi": 55.056,
-        "stoch_k": 73.0331,
-        "stoch_d": 76.1895,
-        "macd": 0.3469,
-        "macd_signal": 0.0046,
-        "macd_hist": 0.3424,
-        "bb_upper": 32.6129,
-        "bb_mid": 29.6465,
-        "bb_lower": 26.6801,
-        "atr": 1.5046,
-        "ma50": 30.5172,
-        "ma200": 25.5356,
-        "price": 31.23,
-        "vol_ratio": 0.9,
-        "above_ma50": true,
+        "rsi": 50.4964,
+        "stoch_k": 61.7197,
+        "stoch_d": 67.5717,
+        "macd": 0.3168,
+        "macd_signal": 0.1248,
+        "macd_hist": 0.192,
+        "bb_upper": 32.801,
+        "bb_mid": 29.8945,
+        "bb_lower": 26.988,
+        "atr": 1.4768,
+        "ma50": 30.5088,
+        "ma200": 25.6678,
+        "price": 30.44,
+        "vol_ratio": 0.16,
+        "above_ma50": false,
         "above_ma200": true
       },
       "patterns": {
@@ -43,7 +43,7 @@
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
-        "near_support": false,
+        "near_support": true,
         "near_resistance": false,
         "in_fib_zone": true
       },
@@ -59,62 +59,63 @@
         "trailing_k": 2.5
       },
       "support_levels": [
-        28.29
+        26.88,
+        30.05
       ],
       "resistance_levels": [
-        33.39
+        33.35
       ],
       "fib_levels": {
         "0.0": 36.23,
-        "23.6": 33.28,
-        "38.2": 31.45,
-        "50.0": 29.98,
-        "61.8": 28.5,
-        "78.6": 26.4,
-        "100.0": 23.73
+        "23.6": 33.35,
+        "38.2": 31.56,
+        "50.0": 30.12,
+        "61.8": 28.68,
+        "78.6": 26.63,
+        "100.0": 24.02
       }
     },
     "weekly": {
       "signal": "HOLD",
-      "score": 50.0,
-      "reason": "Neutral zone (50.0)",
+      "score": 41.0,
+      "reason": "Neutral zone (41.0) | Candle: evening_star (bearish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 50.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 50.0
+        "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 55.7281,
-        "stoch_k": 51.0743,
-        "stoch_d": 42.0716,
-        "macd": 1.4591,
-        "macd_signal": 1.7652,
-        "macd_hist": -0.3061,
-        "bb_upper": 35.0872,
-        "bb_mid": 30.7577,
-        "bb_lower": 26.4283,
-        "atr": 3.0443,
-        "ma50": 24.872,
+        "rsi": 53.8039,
+        "stoch_k": 48.2336,
+        "stoch_d": 41.1247,
+        "macd": 1.3961,
+        "macd_signal": 1.7526,
+        "macd_hist": -0.3565,
+        "bb_upper": 35.044,
+        "bb_mid": 30.7182,
+        "bb_lower": 26.3925,
+        "atr": 3.1208,
+        "ma50": 24.8562,
         "ma200": NaN,
-        "price": 31.23,
-        "vol_ratio": 0.19,
+        "price": 30.44,
+        "vol_ratio": 0.39,
         "above_ma50": true,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "evening_star",
+          "direction": "bearish"
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
         "near_support": false,
-        "near_resistance": false,
+        "near_resistance": true,
         "in_fib_zone": false
       },
       "trade_levels": {

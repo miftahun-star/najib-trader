@@ -1,50 +1,50 @@
 {
   "ticker": "GILD",
   "market": "US",
-  "last_updated": "2026-12-09T01:06:42Z",
+  "last_updated": "2026-12-09T15:48:28Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
-      "signal": "WATCH",
-      "score": 31.0,
-      "reason": "Depressed score (31.0) but not at confirmed range high | Bearish divergence detected | Candle: bearish_engulfing (bearish)",
+      "signal": "HOLD",
+      "score": 40.0,
+      "reason": "Neutral zone (40.0) | Bearish divergence detected",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 10.0,
-        "candle_pattern": 10.0,
+        "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 30.0
+        "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 56.9336,
-        "stoch_k": 57.5045,
-        "stoch_d": 58.3707,
-        "macd": 3.271,
-        "macd_signal": 3.7491,
-        "macd_hist": -0.4781,
-        "bb_upper": 178.9162,
-        "bb_mid": 171.6025,
-        "bb_lower": 164.2888,
-        "atr": 4.2337,
-        "ma50": 162.2528,
-        "ma200": 142.4699,
-        "price": 173.35,
-        "vol_ratio": 1.18,
+        "rsi": 53.916,
+        "stoch_k": 50.3472,
+        "stoch_d": 55.059,
+        "macd": 2.6256,
+        "macd_signal": 3.3924,
+        "macd_hist": -0.7668,
+        "bb_upper": 178.9925,
+        "bb_mid": 171.7692,
+        "bb_lower": 164.546,
+        "atr": 4.1397,
+        "ma50": 163.0535,
+        "ma200": 142.7265,
+        "price": 171.805,
+        "vol_ratio": 0.11,
         "above_ma50": true,
         "above_ma200": true
       },
       "patterns": {
         "candle": {
-          "name": "bearish_engulfing",
-          "direction": "bearish"
+          "name": null,
+          "direction": null
         },
         "bullish_divergence": false,
         "bearish_divergence": true,
         "bb_touch": "none",
         "volume_climax": false,
         "near_support": false,
-        "near_resistance": true,
+        "near_resistance": false,
         "in_fib_zone": false
       },
       "trade_levels": {
@@ -59,14 +59,14 @@
         "trailing_k": 2.5
       },
       "support_levels": [
-        127.58,
         142.56,
+        127.93,
         149.87,
         164.4
       ],
       "resistance_levels": [
+        176.02,
         150.7,
-        175.93,
         136.26
       ],
       "fib_levels": {
@@ -81,38 +81,38 @@
     },
     "weekly": {
       "signal": "HOLD",
-      "score": 48.1,
-      "reason": "Neutral zone (48.1)",
+      "score": 42.4,
+      "reason": "Neutral zone (42.4) | Candle: evening_star (bearish)",
       "components": {
-        "rsi_stoch": 40.4,
+        "rsi_stoch": 42.2,
         "divergence": 50.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 68.3916,
-        "stoch_k": 87.6612,
-        "stoch_d": 85.2665,
-        "macd": 10.5356,
-        "macd_signal": 8.632,
-        "macd_hist": 1.9037,
-        "bb_upper": 183.0908,
-        "bb_mid": 154.4647,
-        "bb_lower": 125.8387,
-        "atr": 8.593,
-        "ma50": 141.808,
+        "rsi": 66.6554,
+        "stoch_k": 86.2723,
+        "stoch_d": 84.8035,
+        "macd": 10.4124,
+        "macd_signal": 8.6073,
+        "macd_hist": 1.8051,
+        "bb_upper": 182.8065,
+        "bb_mid": 154.3875,
+        "bb_lower": 125.9685,
+        "atr": 8.766,
+        "ma50": 141.7771,
         "ma200": NaN,
-        "price": 173.35,
-        "vol_ratio": 0.25,
+        "price": 171.805,
+        "vol_ratio": 0.63,
         "above_ma50": true,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "evening_star",
+          "direction": "bearish"
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
