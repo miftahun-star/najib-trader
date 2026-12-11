@@ -1,51 +1,51 @@
 {
   "ticker": "OKE",
   "market": "US",
-  "last_updated": "2026-12-10T17:33:22Z",
+  "last_updated": "2026-12-11T18:55:19Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
       "signal": "HOLD",
-      "score": 43.8,
-      "reason": "Neutral zone (43.8) | Candle: evening_star (bearish)",
+      "score": 53.0,
+      "reason": "Neutral zone (53.0)",
       "components": {
-        "rsi_stoch": 37.6,
+        "rsi_stoch": 50.0,
         "divergence": 50.0,
-        "candle_pattern": 10.0,
+        "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 65.0
+        "sr_fib": 70.0
       },
       "indicators": {
-        "rsi": 58.8005,
-        "stoch_k": 89.8872,
-        "stoch_d": 90.7478,
-        "macd": 0.913,
-        "macd_signal": 0.1625,
-        "macd_hist": 0.7506,
-        "bb_upper": 94.8921,
-        "bb_mid": 88.9865,
-        "bb_lower": 83.0809,
-        "atr": 2.2262,
-        "ma50": 89.8722,
-        "ma200": 88.1949,
-        "price": 92.5,
-        "vol_ratio": 0.32,
-        "above_ma50": true,
-        "above_ma200": true
+        "rsi": 44.4495,
+        "stoch_k": 71.605,
+        "stoch_d": 83.5018,
+        "macd": 0.5792,
+        "macd_signal": 0.2413,
+        "macd_hist": 0.3378,
+        "bb_upper": 94.8032,
+        "bb_mid": 88.9175,
+        "bb_lower": 83.0318,
+        "atr": 2.4245,
+        "ma50": 89.8978,
+        "ma200": 88.2266,
+        "price": 87.83,
+        "vol_ratio": 0.69,
+        "above_ma50": false,
+        "above_ma200": false
       },
       "patterns": {
         "candle": {
-          "name": "evening_star",
-          "direction": "bearish"
+          "name": null,
+          "direction": null
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
-        "near_support": false,
+        "near_support": true,
         "near_resistance": false,
-        "in_fib_zone": true
+        "in_fib_zone": false
       },
       "trade_levels": {
         "entry": null,
@@ -77,45 +77,45 @@
     },
     "weekly": {
       "signal": "WATCH",
-      "score": 37.0,
-      "reason": "Depressed score (37.0) but not at confirmed range high | Bearish divergence detected",
+      "score": 34.0,
+      "reason": "Depressed score (34.0) but not at confirmed range high | Bearish divergence detected | Candle: bearish_engulfing (bearish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 10.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 30.0
+        "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 53.9112,
-        "stoch_k": 51.6995,
-        "stoch_d": 37.282,
-        "macd": 1.0135,
-        "macd_signal": 1.4106,
-        "macd_hist": -0.3971,
-        "bb_upper": 98.0362,
-        "bb_mid": 90.734,
-        "bb_lower": 83.4318,
-        "atr": 5.5681,
-        "ma50": 86.295,
+        "rsi": 49.0308,
+        "stoch_k": 41.7688,
+        "stoch_d": 33.9718,
+        "macd": 0.6409,
+        "macd_signal": 1.3361,
+        "macd_hist": -0.6951,
+        "bb_upper": 97.8634,
+        "bb_mid": 90.5005,
+        "bb_lower": 83.1377,
+        "atr": 5.8589,
+        "ma50": 86.2016,
         "ma200": NaN,
-        "price": 92.5,
-        "vol_ratio": 0.66,
+        "price": 87.83,
+        "vol_ratio": 0.89,
         "above_ma50": true,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "bearish_engulfing",
+          "direction": "bearish"
         },
         "bullish_divergence": false,
         "bearish_divergence": true,
         "bb_touch": "none",
         "volume_climax": false,
         "near_support": false,
-        "near_resistance": true,
+        "near_resistance": false,
         "in_fib_zone": false
       },
       "trade_levels": {
@@ -130,8 +130,7 @@
         "trailing_k": 2.5
       },
       "support_levels": [
-        67.23,
-        81.07
+        74.15
       ],
       "resistance_levels": [
         95.21,
