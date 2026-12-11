@@ -1,50 +1,50 @@
 {
   "ticker": "ASII.JK",
   "market": "IHSG",
-  "last_updated": "2026-12-10T17:32:50Z",
+  "last_updated": "2026-12-11T18:54:57Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
       "signal": "HOLD",
-      "score": 40.0,
-      "reason": "Neutral zone (40.0) | Bearish divergence detected",
+      "score": 43.0,
+      "reason": "Neutral zone (43.0) | Bearish divergence detected | Candle: bullish_engulfing (bullish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 10.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 90.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 50.0
+        "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 54.8945,
-        "stoch_k": 61.9048,
+        "rsi": 58.0042,
+        "stoch_k": 63.0952,
         "stoch_d": 64.2857,
-        "macd": 167.072,
-        "macd_signal": 198.5104,
-        "macd_hist": -31.4383,
-        "bb_upper": 5903.0499,
-        "bb_mid": 5595.0,
-        "bb_lower": 5286.9501,
-        "atr": 183.6678,
-        "ma50": 5072.7482,
-        "ma200": 5173.8438,
-        "price": 5575.0,
-        "vol_ratio": 0.68,
+        "macd": 158.9447,
+        "macd_signal": 190.5972,
+        "macd_hist": -31.6525,
+        "bb_upper": 5908.3806,
+        "bb_mid": 5606.25,
+        "bb_lower": 5304.1194,
+        "atr": 183.0487,
+        "ma50": 5097.8859,
+        "ma200": 5170.2793,
+        "price": 5675.0,
+        "vol_ratio": 0.69,
         "above_ma50": true,
         "above_ma200": true
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "bullish_engulfing",
+          "direction": "bullish"
         },
         "bullish_divergence": false,
         "bearish_divergence": true,
         "bb_touch": "none",
         "volume_climax": false,
         "near_support": false,
-        "near_resistance": false,
+        "near_resistance": true,
         "in_fib_zone": false
       },
       "trade_levels": {
@@ -59,7 +59,7 @@
         "trailing_k": 2.5
       },
       "support_levels": [
-        4655.39
+        4631.26
       ],
       "resistance_levels": [
         4932.36,
@@ -76,32 +76,32 @@
       }
     },
     "weekly": {
-      "signal": "HOLD",
-      "score": 59.7,
-      "reason": "Neutral zone (59.7) | Bullish divergence detected",
+      "signal": "WATCH",
+      "score": 62.3,
+      "reason": "Elevated score (62.3) but not at confirmed range low | Bullish divergence detected",
       "components": {
-        "rsi_stoch": 37.2,
+        "rsi_stoch": 35.1,
         "divergence": 90.0,
         "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 65.0
+        "sr_fib": 85.0
       },
       "indicators": {
-        "rsi": 59.1387,
-        "stoch_k": 90.2751,
-        "stoch_d": 89.1348,
-        "macd": 111.649,
-        "macd_signal": -36.0012,
-        "macd_hist": 147.6502,
-        "bb_upper": 5779.6955,
-        "bb_mid": 4930.4221,
-        "bb_lower": 4081.1488,
-        "atr": 394.3508,
-        "ma50": 5310.8941,
+        "rsi": 61.3176,
+        "stoch_k": 91.9586,
+        "stoch_d": 89.696,
+        "macd": 119.6262,
+        "macd_signal": -34.4058,
+        "macd_hist": 154.032,
+        "bb_upper": 5801.6815,
+        "bb_mid": 4935.4221,
+        "bb_lower": 4069.1627,
+        "atr": 396.1373,
+        "ma50": 5312.8941,
         "ma200": NaN,
-        "price": 5575.0,
-        "vol_ratio": 0.38,
+        "price": 5675.0,
+        "vol_ratio": 0.5,
         "above_ma50": true,
         "above_ma200": null
       },
@@ -115,7 +115,7 @@
         "bb_touch": "none",
         "volume_climax": false,
         "near_support": true,
-        "near_resistance": true,
+        "near_resistance": false,
         "in_fib_zone": true
       },
       "trade_levels": {
