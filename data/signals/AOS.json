@@ -1,43 +1,43 @@
 {
   "ticker": "AOS",
   "market": "US",
-  "last_updated": "2026-12-11T18:55:03Z",
+  "last_updated": "2026-12-14T18:16:41Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
-      "signal": "HOLD",
-      "score": 40.0,
-      "reason": "Neutral zone (40.0) | Bearish divergence detected",
+      "signal": "WATCH",
+      "score": 35.8,
+      "reason": "Depressed score (35.8) but not at confirmed range high | Bearish divergence detected | Candle: bearish_engulfing (bearish)",
       "components": {
-        "rsi_stoch": 50.0,
+        "rsi_stoch": 58.9,
         "divergence": 10.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 51.3643,
-        "stoch_k": 30.5403,
-        "stoch_d": 38.9638,
-        "macd": 0.5905,
-        "macd_signal": 0.9249,
-        "macd_hist": -0.3344,
-        "bb_upper": 67.6835,
-        "bb_mid": 65.156,
-        "bb_lower": 62.6285,
-        "atr": 1.7314,
-        "ma50": 62.4989,
-        "ma200": 61.2912,
-        "price": 64.91,
-        "vol_ratio": 0.35,
+        "rsi": 45.6787,
+        "stoch_k": 12.9124,
+        "stoch_d": 24.7905,
+        "macd": 0.3662,
+        "macd_signal": 0.8051,
+        "macd_hist": -0.4389,
+        "bb_upper": 67.7217,
+        "bb_mid": 65.085,
+        "bb_lower": 62.4483,
+        "atr": 1.7491,
+        "ma50": 62.6271,
+        "ma200": 61.2222,
+        "price": 63.45,
+        "vol_ratio": 0.32,
         "above_ma50": true,
         "above_ma200": true
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "bearish_engulfing",
+          "direction": "bearish"
         },
         "bullish_divergence": false,
         "bearish_divergence": true,
@@ -80,39 +80,39 @@
       }
     },
     "weekly": {
-      "signal": "WATCH",
-      "score": 36.9,
-      "reason": "Depressed score (36.9) but not at confirmed range high | Candle: evening_star (bearish)",
+      "signal": "HOLD",
+      "score": 47.0,
+      "reason": "Neutral zone (47.0)",
       "components": {
-        "rsi_stoch": 40.9,
+        "rsi_stoch": 50.0,
         "divergence": 50.0,
-        "candle_pattern": 10.0,
+        "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 15.0
+        "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 56.2009,
-        "stoch_k": 87.2937,
-        "stoch_d": 82.6932,
-        "macd": 1.0831,
-        "macd_signal": 0.127,
-        "macd_hist": 0.9561,
-        "bb_upper": 68.2736,
-        "bb_mid": 61.3469,
-        "bb_lower": 54.4202,
-        "atr": 3.6644,
-        "ma50": 63.2332,
+        "rsi": 52.8068,
+        "stoch_k": 76.1166,
+        "stoch_d": 81.8129,
+        "macd": 0.9795,
+        "macd_signal": 0.2909,
+        "macd_hist": 0.6887,
+        "bb_upper": 68.3861,
+        "bb_mid": 61.4994,
+        "bb_lower": 54.6127,
+        "atr": 3.544,
+        "ma50": 63.1538,
         "ma200": NaN,
-        "price": 64.91,
-        "vol_ratio": 0.61,
+        "price": 63.45,
+        "vol_ratio": 0.06,
         "above_ma50": true,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": "evening_star",
-          "direction": "bearish"
+          "name": null,
+          "direction": null
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
@@ -120,7 +120,7 @@
         "volume_climax": false,
         "near_support": false,
         "near_resistance": true,
-        "in_fib_zone": true
+        "in_fib_zone": false
       },
       "trade_levels": {
         "entry": null,
@@ -153,7 +153,7 @@
   },
   "yearly_trend": {
     "bias": "bullish",
-    "ma200_position": "above",
+    "ma200_position": "below",
     "structure": "uptrend (HH+HL)",
     "description": "Long-term trend bias \u2014 not a reversal call"
   }

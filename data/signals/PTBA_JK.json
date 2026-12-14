@@ -1,51 +1,51 @@
 {
   "ticker": "PTBA.JK",
   "market": "IHSG",
-  "last_updated": "2026-12-11T18:55:01Z",
+  "last_updated": "2026-12-14T18:16:39Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
       "signal": "HOLD",
-      "score": 50.0,
-      "reason": "Neutral zone (50.0)",
+      "score": 49.2,
+      "reason": "Neutral zone (49.2) | Candle: bearish_engulfing (bearish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 50.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 50.0
+        "sr_fib": 85.0
       },
       "indicators": {
-        "rsi": 50.7284,
-        "stoch_k": 54.1667,
-        "stoch_d": 59.7222,
-        "macd": 8.5657,
-        "macd_signal": 2.5461,
-        "macd_hist": 6.0196,
-        "bb_upper": 3237.3319,
-        "bb_mid": 3061.5,
-        "bb_lower": 2885.6681,
-        "atr": 102.0617,
-        "ma50": 3108.6,
-        "ma200": 2758.8197,
-        "price": 3080.0,
-        "vol_ratio": 0.28,
+        "rsi": 45.7656,
+        "stoch_k": 44.7917,
+        "stoch_d": 51.7361,
+        "macd": 2.3827,
+        "macd_signal": 2.5134,
+        "macd_hist": -0.1307,
+        "bb_upper": 3216.4896,
+        "bb_mid": 3052.0,
+        "bb_lower": 2887.5104,
+        "atr": 101.2002,
+        "ma50": 3105.2,
+        "ma200": 2761.6878,
+        "price": 3010.0,
+        "vol_ratio": 0.83,
         "above_ma50": false,
         "above_ma200": true
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "bearish_engulfing",
+          "direction": "bearish"
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
-        "near_support": false,
+        "near_support": true,
         "near_resistance": false,
-        "in_fib_zone": false
+        "in_fib_zone": true
       },
       "trade_levels": {
         "entry": null,
@@ -78,39 +78,39 @@
       }
     },
     "weekly": {
-      "signal": "HOLD",
-      "score": 40.0,
-      "reason": "Neutral zone (40.0) | Bearish divergence detected",
+      "signal": "WATCH",
+      "score": 34.0,
+      "reason": "Depressed score (34.0) but not at confirmed range high | Bearish divergence detected | Candle: bearish_engulfing (bearish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 10.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 55.3069,
-        "stoch_k": 57.9975,
-        "stoch_d": 59.6342,
-        "macd": 141.6262,
-        "macd_signal": 145.3726,
-        "macd_hist": -3.7464,
-        "bb_upper": 3585.6703,
-        "bb_mid": 2917.0,
-        "bb_lower": 2248.3297,
-        "atr": 253.6533,
-        "ma50": 2699.7647,
+        "rsi": 53.3905,
+        "stoch_k": 55.3155,
+        "stoch_d": 58.7402,
+        "macd": 136.1003,
+        "macd_signal": 144.3412,
+        "macd_hist": -8.241,
+        "bb_upper": 3579.3046,
+        "bb_mid": 2913.5,
+        "bb_lower": 2247.6954,
+        "atr": 255.8033,
+        "ma50": 2698.3647,
         "ma200": NaN,
-        "price": 3080.0,
-        "vol_ratio": 0.22,
+        "price": 3010.0,
+        "vol_ratio": 0.3,
         "above_ma50": true,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "bearish_engulfing",
+          "direction": "bearish"
         },
         "bullish_divergence": false,
         "bearish_divergence": true,
