@@ -1,43 +1,43 @@
 {
   "ticker": "OKE",
   "market": "US",
-  "last_updated": "2026-12-11T18:55:19Z",
+  "last_updated": "2026-12-14T18:16:54Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
       "signal": "HOLD",
-      "score": 53.0,
-      "reason": "Neutral zone (53.0)",
+      "score": 56.8,
+      "reason": "Neutral zone (56.8) | Candle: hammer (bullish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 50.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 75.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 70.0
       },
       "indicators": {
-        "rsi": 44.4495,
-        "stoch_k": 71.605,
-        "stoch_d": 83.5018,
-        "macd": 0.5792,
-        "macd_signal": 0.2413,
-        "macd_hist": 0.3378,
-        "bb_upper": 94.8032,
-        "bb_mid": 88.9175,
-        "bb_lower": 83.0318,
-        "atr": 2.4245,
-        "ma50": 89.8978,
-        "ma200": 88.2266,
-        "price": 87.83,
-        "vol_ratio": 0.69,
+        "rsi": 45.6263,
+        "stoch_k": 55.1485,
+        "stoch_d": 71.3193,
+        "macd": 0.3158,
+        "macd_signal": 0.2486,
+        "macd_hist": 0.0673,
+        "bb_upper": 94.715,
+        "bb_mid": 88.804,
+        "bb_lower": 82.893,
+        "atr": 2.354,
+        "ma50": 89.9092,
+        "ma200": 88.2643,
+        "price": 88.08,
+        "vol_ratio": 0.35,
         "above_ma50": false,
         "above_ma200": false
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "hammer",
+          "direction": "bullish"
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
@@ -59,7 +59,7 @@
         "trailing_k": 2.5
       },
       "support_levels": [
-        83.64,
+        83.14,
         90.11
       ],
       "resistance_levels": [
@@ -76,39 +76,39 @@
       }
     },
     "weekly": {
-      "signal": "WATCH",
-      "score": 34.0,
-      "reason": "Depressed score (34.0) but not at confirmed range high | Bearish divergence detected | Candle: bearish_engulfing (bearish)",
+      "signal": "HOLD",
+      "score": 43.8,
+      "reason": "Neutral zone (43.8) | Bearish divergence detected | Candle: hammer (bullish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 10.0,
-        "candle_pattern": 10.0,
+        "candle_pattern": 75.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 49.0308,
-        "stoch_k": 41.7688,
-        "stoch_d": 33.9718,
-        "macd": 0.6409,
-        "macd_signal": 1.3361,
-        "macd_hist": -0.6951,
-        "bb_upper": 97.8634,
-        "bb_mid": 90.5005,
-        "bb_lower": 83.1377,
-        "atr": 5.8589,
-        "ma50": 86.2016,
+        "rsi": 49.3604,
+        "stoch_k": 41.7843,
+        "stoch_d": 38.4132,
+        "macd": 0.4451,
+        "macd_signal": 1.1516,
+        "macd_hist": -0.7065,
+        "bb_upper": 97.8891,
+        "bb_mid": 90.437,
+        "bb_lower": 82.9849,
+        "atr": 5.5431,
+        "ma50": 86.5347,
         "ma200": NaN,
-        "price": 87.83,
-        "vol_ratio": 0.89,
+        "price": 88.08,
+        "vol_ratio": 0.06,
         "above_ma50": true,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": "bearish_engulfing",
-          "direction": "bearish"
+          "name": "hammer",
+          "direction": "bullish"
         },
         "bullish_divergence": false,
         "bearish_divergence": true,
@@ -130,7 +130,8 @@
         "trailing_k": 2.5
       },
       "support_levels": [
-        74.15
+        81.31,
+        67.23
       ],
       "resistance_levels": [
         95.21,
@@ -148,9 +149,9 @@
     }
   },
   "yearly_trend": {
-    "bias": "volatile",
+    "bias": "bearish",
     "ma200_position": "above",
-    "structure": "expanding (HH+LL)",
+    "structure": "downtrend (LH+LL)",
     "description": "Long-term trend bias \u2014 not a reversal call"
   }
 }

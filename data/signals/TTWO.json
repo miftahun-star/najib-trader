@@ -1,38 +1,38 @@
 {
   "ticker": "TTWO",
   "market": "US",
-  "last_updated": "2026-12-11T18:55:21Z",
+  "last_updated": "2026-12-14T18:16:56Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
-      "signal": "HOLD",
-      "score": 43.0,
-      "reason": "Neutral zone (43.0) | Bearish divergence detected",
+      "signal": "WATCH",
+      "score": 34.8,
+      "reason": "Depressed score (34.8) but not at confirmed range high | Bearish divergence detected",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 10.0,
         "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 70.0
+        "sr_fib": 15.0
       },
       "indicators": {
-        "rsi": 55.2642,
-        "stoch_k": 72.9004,
-        "stoch_d": 77.3546,
-        "macd": 5.9645,
-        "macd_signal": 6.1423,
-        "macd_hist": -0.1778,
-        "bb_upper": 249.3984,
-        "bb_mid": 225.8075,
-        "bb_lower": 202.2166,
-        "atr": 10.8569,
-        "ma50": 214.08,
-        "ma200": 220.5508,
-        "price": 232.5,
-        "vol_ratio": 0.22,
+        "rsi": 45.7453,
+        "stoch_k": 51.3122,
+        "stoch_d": 66.9921,
+        "macd": 4.3724,
+        "macd_signal": 5.7814,
+        "macd_hist": -1.409,
+        "bb_upper": 249.1007,
+        "bb_mid": 225.232,
+        "bb_lower": 201.3633,
+        "atr": 11.2668,
+        "ma50": 214.3516,
+        "ma200": 220.5749,
+        "price": 216.85,
+        "vol_ratio": 0.4,
         "above_ma50": true,
-        "above_ma200": true
+        "above_ma200": false
       },
       "patterns": {
         "candle": {
@@ -43,9 +43,9 @@
         "bearish_divergence": true,
         "bb_touch": "none",
         "volume_climax": false,
-        "near_support": true,
-        "near_resistance": false,
-        "in_fib_zone": false
+        "near_support": false,
+        "near_resistance": true,
+        "in_fib_zone": true
       },
       "trade_levels": {
         "entry": null,
@@ -64,7 +64,7 @@
       ],
       "resistance_levels": [
         214.85,
-        247.37
+        246.86
       ],
       "fib_levels": {
         "0.0": 256.62,
@@ -78,32 +78,32 @@
     },
     "weekly": {
       "signal": "HOLD",
-      "score": 47.0,
-      "reason": "Neutral zone (47.0)",
+      "score": 50.8,
+      "reason": "Neutral zone (50.8)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 50.0,
         "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 30.0
+        "sr_fib": 55.0
       },
       "indicators": {
-        "rsi": 54.7287,
-        "stoch_k": 79.666,
-        "stoch_d": 68.7624,
-        "macd": -0.2694,
-        "macd_signal": -2.8509,
-        "macd_hist": 2.5815,
-        "bb_upper": 254.5708,
-        "bb_mid": 220.5765,
-        "bb_lower": 186.5822,
-        "atr": 20.0787,
-        "ma50": 221.034,
+        "rsi": 48.4706,
+        "stoch_k": 71.0013,
+        "stoch_d": 72.3132,
+        "macd": -0.5893,
+        "macd_signal": -2.4041,
+        "macd_hist": 1.8148,
+        "bb_upper": 251.5467,
+        "bb_mid": 219.246,
+        "bb_lower": 186.9453,
+        "atr": 19.8272,
+        "ma50": 220.3282,
         "ma200": NaN,
-        "price": 232.5,
-        "vol_ratio": 0.78,
-        "above_ma50": true,
+        "price": 216.85,
+        "vol_ratio": 0.13,
+        "above_ma50": false,
         "above_ma200": null
       },
       "patterns": {
@@ -115,9 +115,9 @@
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
-        "near_support": false,
-        "near_resistance": true,
-        "in_fib_zone": false
+        "near_support": true,
+        "near_resistance": false,
+        "in_fib_zone": true
       },
       "trade_levels": {
         "entry": null,
@@ -138,19 +138,19 @@
       ],
       "fib_levels": {
         "0.0": 265.94,
-        "23.6": 245.17,
-        "38.2": 232.32,
-        "50.0": 221.93,
-        "61.8": 211.55,
-        "78.6": 196.76,
-        "100.0": 177.93
+        "23.6": 245.57,
+        "38.2": 232.96,
+        "50.0": 222.78,
+        "61.8": 212.59,
+        "78.6": 198.08,
+        "100.0": 179.61
       }
     }
   },
   "yearly_trend": {
-    "bias": "consolidating",
-    "ma200_position": "above",
-    "structure": "contracting (LH+HL)",
+    "bias": "bullish",
+    "ma200_position": "below",
+    "structure": "uptrend (HH+HL)",
     "description": "Long-term trend bias \u2014 not a reversal call"
   }
 }

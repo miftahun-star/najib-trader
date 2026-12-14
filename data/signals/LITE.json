@@ -1,36 +1,36 @@
 {
   "ticker": "LITE",
   "market": "US",
-  "last_updated": "2026-12-11T18:55:18Z",
+  "last_updated": "2026-12-14T18:16:53Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
-      "signal": "WATCH",
-      "score": 63.0,
-      "reason": "Elevated score (63.0) but not at confirmed range low | Bullish divergence detected",
+      "signal": "HOLD",
+      "score": 57.0,
+      "reason": "Neutral zone (57.0) | Bullish divergence detected",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 90.0,
         "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 70.0
+        "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 45.7994,
-        "stoch_k": 66.715,
-        "stoch_d": 65.7851,
-        "macd": -33.2213,
-        "macd_signal": -47.5069,
-        "macd_hist": 14.2856,
-        "bb_upper": 628.4073,
-        "bb_mid": 549.5675,
-        "bb_lower": 470.7277,
-        "atr": 53.91,
-        "ma50": 720.1439,
-        "ma200": 811.3885,
-        "price": 565.64,
-        "vol_ratio": 0.55,
+        "rsi": 48.8201,
+        "stoch_k": 69.5763,
+        "stoch_d": 67.7078,
+        "macd": -28.0679,
+        "macd_signal": -43.5024,
+        "macd_hist": 15.4345,
+        "bb_upper": 628.4334,
+        "bb_mid": 549.747,
+        "bb_lower": 471.0606,
+        "atr": 53.0622,
+        "ma50": 710.4397,
+        "ma200": 810.885,
+        "price": 591.07,
+        "vol_ratio": 0.67,
         "above_ma50": false,
         "above_ma200": false
       },
@@ -43,8 +43,8 @@
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
-        "near_support": true,
-        "near_resistance": false,
+        "near_support": false,
+        "near_resistance": true,
         "in_fib_zone": false
       },
       "trade_levels": {
@@ -78,10 +78,10 @@
     },
     "weekly": {
       "signal": "HOLD",
-      "score": 48.5,
-      "reason": "Neutral zone (48.5)",
+      "score": 47.8,
+      "reason": "Neutral zone (47.8)",
       "components": {
-        "rsi_stoch": 53.5,
+        "rsi_stoch": 50.0,
         "divergence": 50.0,
         "candle_pattern": 50.0,
         "bb_touch": 50.0,
@@ -89,20 +89,20 @@
         "sr_fib": 35.0
       },
       "indicators": {
-        "rsi": 41.7874,
-        "stoch_k": 17.1826,
-        "stoch_d": 12.3742,
-        "macd": -61.3397,
-        "macd_signal": -12.8347,
-        "macd_hist": -48.505,
-        "bb_upper": 1173.4572,
-        "bb_mid": 791.8235,
-        "bb_lower": 410.1898,
-        "atr": 159.3185,
-        "ma50": 746.1446,
+        "rsi": 43.059,
+        "stoch_k": 21.1849,
+        "stoch_d": 16.6205,
+        "macd": -62.6186,
+        "macd_signal": -22.6717,
+        "macd_hist": -39.9469,
+        "bb_upper": 1175.8329,
+        "bb_mid": 786.137,
+        "bb_lower": 396.4412,
+        "atr": 150.9424,
+        "ma50": 750.4266,
         "ma200": NaN,
-        "price": 565.64,
-        "vol_ratio": 0.64,
+        "price": 591.07,
+        "vol_ratio": 0.12,
         "above_ma50": false,
         "above_ma200": null
       },
@@ -130,7 +130,9 @@
         "trailing_stop": null,
         "trailing_k": 2.5
       },
-      "support_levels": [],
+      "support_levels": [
+        373.84
+      ],
       "resistance_levels": [
         1114.34
       ],
