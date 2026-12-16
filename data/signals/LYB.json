@@ -1,48 +1,48 @@
 {
   "ticker": "LYB",
   "market": "US",
-  "last_updated": "2026-12-16T13:52:57Z",
+  "last_updated": "2026-12-16T22:28:16Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
-      "signal": "WATCH",
-      "score": 61.2,
-      "reason": "Elevated score (61.2) but not at confirmed range low",
+      "signal": "HOLD",
+      "score": 58.3,
+      "reason": "Neutral zone (58.3) | Candle: bearish_engulfing (bearish)",
       "components": {
-        "rsi_stoch": 79.9,
+        "rsi_stoch": 80.4,
         "divergence": 50.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 10.0,
         "bb_touch": 85.0,
-        "volume_climax": 50.0,
+        "volume_climax": 80.0,
         "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 21.0734,
-        "stoch_k": 2.052,
-        "stoch_d": 2.0317,
-        "macd": -3.2861,
-        "macd_signal": -2.4325,
-        "macd_hist": -0.8536,
-        "bb_upper": 61.7804,
-        "bb_mid": 54.1838,
-        "bb_lower": 46.5873,
-        "atr": 2.001,
-        "ma50": 59.1145,
-        "ma200": 62.9728,
-        "price": 46.42,
-        "vol_ratio": 1.38,
+        "rsi": 19.0806,
+        "stoch_k": 2.9727,
+        "stoch_d": 2.0765,
+        "macd": -3.5711,
+        "macd_signal": -2.6602,
+        "macd_hist": -0.9109,
+        "bb_upper": 61.5843,
+        "bb_mid": 53.4296,
+        "bb_lower": 45.2749,
+        "atr": 2.0102,
+        "ma50": 58.8476,
+        "ma200": 62.9156,
+        "price": 44.88,
+        "vol_ratio": 2.25,
         "above_ma50": false,
         "above_ma200": false
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "bearish_engulfing",
+          "direction": "bearish"
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
         "bb_touch": "lower",
-        "volume_climax": false,
+        "volume_climax": true,
         "near_support": false,
         "near_resistance": false,
         "in_fib_zone": false
@@ -67,12 +67,12 @@
       ],
       "fib_levels": {
         "0.0": 67.97,
-        "23.6": 62.78,
-        "38.2": 59.57,
-        "50.0": 56.97,
-        "61.8": 54.38,
-        "78.6": 50.69,
-        "100.0": 45.98
+        "23.6": 62.4,
+        "38.2": 58.96,
+        "50.0": 56.18,
+        "61.8": 53.4,
+        "78.6": 49.44,
+        "100.0": 44.39
       }
     },
     "weekly": {
@@ -80,7 +80,7 @@
       "score": 61.9,
       "reason": "Elevated score (61.9) but not at confirmed range low",
       "components": {
-        "rsi_stoch": 68.3,
+        "rsi_stoch": 68.2,
         "divergence": 50.0,
         "candle_pattern": 50.0,
         "bb_touch": 85.0,
@@ -88,20 +88,20 @@
         "sr_fib": 70.0
       },
       "indicators": {
-        "rsi": 35.8229,
-        "stoch_k": 5.3763,
-        "stoch_d": 10.6242,
-        "macd": -2.3441,
-        "macd_signal": -0.6031,
-        "macd_hist": -1.741,
-        "bb_upper": 70.823,
-        "bb_mid": 59.6471,
-        "bb_lower": 48.4712,
-        "atr": 5.224,
-        "ma50": 60.7137,
+        "rsi": 34.6628,
+        "stoch_k": 5.4021,
+        "stoch_d": 10.6328,
+        "macd": -2.467,
+        "macd_signal": -0.6277,
+        "macd_hist": -1.8393,
+        "bb_upper": 71.1439,
+        "bb_mid": 59.5701,
+        "bb_lower": 47.9964,
+        "atr": 5.3377,
+        "ma50": 60.6829,
         "ma200": NaN,
-        "price": 46.42,
-        "vol_ratio": 0.66,
+        "price": 44.88,
+        "vol_ratio": 1.31,
         "above_ma50": false,
         "above_ma200": null
       },
@@ -133,7 +133,8 @@
         46.3
       ],
       "resistance_levels": [
-        65.97
+        65.97,
+        78.57
       ],
       "fib_levels": {
         "0.0": 81.24,

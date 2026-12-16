@@ -1,36 +1,36 @@
 {
   "ticker": "ON",
   "market": "US",
-  "last_updated": "2026-12-16T13:52:59Z",
+  "last_updated": "2026-12-16T22:28:17Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
-      "signal": "HOLD",
-      "score": 60.0,
-      "reason": "Neutral zone (60.0) | Bullish divergence detected",
+      "signal": "WATCH",
+      "score": 63.0,
+      "reason": "Elevated score (63.0) but not at confirmed range low | Bullish divergence detected",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 90.0,
         "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 50.0
+        "sr_fib": 70.0
       },
       "indicators": {
-        "rsi": 41.2713,
-        "stoch_k": 28.1448,
-        "stoch_d": 32.2215,
-        "macd": -2.2362,
-        "macd_signal": -1.8456,
-        "macd_hist": -0.3907,
-        "bb_upper": 72.4066,
-        "bb_mid": 65.2405,
-        "bb_lower": 58.0744,
-        "atr": 3.8588,
-        "ma50": 70.2772,
-        "ma200": 82.6022,
-        "price": 60.61,
-        "vol_ratio": 0.82,
+        "rsi": 47.663,
+        "stoch_k": 25.7188,
+        "stoch_d": 28.1064,
+        "macd": -2.0197,
+        "macd_signal": -1.8804,
+        "macd_hist": -0.1393,
+        "bb_upper": 72.1327,
+        "bb_mid": 65.0765,
+        "bb_lower": 58.0203,
+        "atr": 3.9304,
+        "ma50": 69.844,
+        "ma200": 82.6084,
+        "price": 64.65,
+        "vol_ratio": 0.96,
         "above_ma50": false,
         "above_ma200": false
       },
@@ -43,7 +43,7 @@
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
-        "near_support": false,
+        "near_support": true,
         "near_resistance": false,
         "in_fib_zone": false
       },
@@ -59,49 +59,49 @@
         "trailing_k": 2.5
       },
       "support_levels": [
-        69.13
+        67.68
       ],
       "resistance_levels": [
         75.43,
         86.24
       ],
       "fib_levels": {
-        "0.0": 89.77,
-        "23.6": 82.15,
-        "38.2": 77.44,
-        "50.0": 73.63,
-        "61.8": 69.82,
-        "78.6": 64.4,
+        "0.0": 86.92,
+        "23.6": 79.97,
+        "38.2": 75.68,
+        "50.0": 72.2,
+        "61.8": 68.73,
+        "78.6": 63.79,
         "100.0": 57.49
       }
     },
     "weekly": {
       "signal": "HOLD",
-      "score": 50.0,
-      "reason": "Neutral zone (50.0)",
+      "score": 47.0,
+      "reason": "Neutral zone (47.0)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 50.0,
         "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 50.0
+        "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 39.3785,
-        "stoch_k": 20.7271,
-        "stoch_d": 23.2873,
-        "macd": -5.3074,
-        "macd_signal": -3.9953,
-        "macd_hist": -1.3121,
-        "bb_upper": 85.8394,
-        "bb_mid": 71.9465,
-        "bb_lower": 58.0536,
-        "atr": 9.3545,
-        "ma50": 78.9404,
+        "rsi": 42.1657,
+        "stoch_k": 25.303,
+        "stoch_d": 24.8125,
+        "macd": -4.9851,
+        "macd_signal": -3.9309,
+        "macd_hist": -1.0542,
+        "bb_upper": 85.4524,
+        "bb_mid": 72.1485,
+        "bb_lower": 58.8446,
+        "atr": 9.4131,
+        "ma50": 79.0212,
         "ma200": NaN,
-        "price": 60.61,
-        "vol_ratio": 0.31,
+        "price": 64.65,
+        "vol_ratio": 0.5,
         "above_ma50": false,
         "above_ma200": null
       },
@@ -114,7 +114,7 @@
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
-        "near_support": true,
+        "near_support": false,
         "near_resistance": true,
         "in_fib_zone": false
       },
@@ -148,7 +148,7 @@
   },
   "yearly_trend": {
     "bias": "bearish",
-    "ma200_position": "below",
+    "ma200_position": "above",
     "structure": "downtrend (LH+LL)",
     "description": "Long-term trend bias \u2014 not a reversal call"
   }
