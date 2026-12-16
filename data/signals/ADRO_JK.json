@@ -1,43 +1,43 @@
 {
   "ticker": "ADRO.JK",
   "market": "IHSG",
-  "last_updated": "2026-12-15T22:27:26Z",
+  "last_updated": "2026-12-16T13:52:41Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
       "signal": "HOLD",
-      "score": 55.2,
-      "reason": "Neutral zone (55.2)",
+      "score": 49.4,
+      "reason": "Neutral zone (49.4) | Candle: bearish_engulfing (bearish)",
       "components": {
-        "rsi_stoch": 61.1,
+        "rsi_stoch": 61.8,
         "divergence": 50.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 70.0
       },
       "indicators": {
-        "rsi": 39.9871,
-        "stoch_k": 11.0832,
-        "stoch_d": 15.3234,
-        "macd": -9.1641,
-        "macd_signal": 12.8232,
-        "macd_hist": -21.9873,
-        "bb_upper": 2665.6049,
-        "bb_mid": 2434.5,
-        "bb_lower": 2203.3951,
-        "atr": 70.7445,
-        "ma50": 2422.8,
-        "ma200": 2427.7484,
-        "price": 2330.0,
-        "vol_ratio": 0.85,
+        "rsi": 39.2278,
+        "stoch_k": 10.5916,
+        "stoch_d": 11.4154,
+        "macd": -16.784,
+        "macd_signal": 6.9017,
+        "macd_hist": -23.6857,
+        "bb_upper": 2666.9871,
+        "bb_mid": 2432.5,
+        "bb_lower": 2198.0129,
+        "atr": 69.2627,
+        "ma50": 2417.2,
+        "ma200": 2428.6284,
+        "price": 2320.0,
+        "vol_ratio": 0.47,
         "above_ma50": false,
         "above_ma200": false
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "bearish_engulfing",
+          "direction": "bearish"
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
@@ -61,11 +61,12 @@
       "support_levels": [
         2580.0,
         2283.33,
-        2436.67,
-        2100.0
+        2100.0,
+        2460.0
       ],
       "resistance_levels": [
-        2582.86
+        2520.0,
+        2640.0
       ],
       "fib_levels": {
         "0.0": 2860.0,
@@ -79,31 +80,31 @@
     },
     "weekly": {
       "signal": "HOLD",
-      "score": 40.0,
-      "reason": "Neutral zone (40.0) | Bearish divergence detected",
+      "score": 43.0,
+      "reason": "Neutral zone (43.0) | Bearish divergence detected",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 10.0,
         "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 50.0
+        "sr_fib": 70.0
       },
       "indicators": {
-        "rsi": 46.9688,
-        "stoch_k": 47.4267,
-        "stoch_d": 47.6714,
-        "macd": 5.987,
-        "macd_signal": 31.5151,
-        "macd_hist": -25.5281,
-        "bb_upper": 2770.725,
-        "bb_mid": 2493.5,
-        "bb_lower": 2216.275,
+        "rsi": 46.6734,
+        "stoch_k": 46.8891,
+        "stoch_d": 47.4922,
+        "macd": 5.1893,
+        "macd_signal": 31.3556,
+        "macd_hist": -26.1663,
+        "bb_upper": 2771.4997,
+        "bb_mid": 2493.0,
+        "bb_lower": 2214.5003,
         "atr": 190.8396,
-        "ma50": 2384.0183,
+        "ma50": 2383.8183,
         "ma200": NaN,
-        "price": 2330.0,
-        "vol_ratio": 0.38,
+        "price": 2320.0,
+        "vol_ratio": 0.46,
         "above_ma50": false,
         "above_ma200": null
       },
@@ -116,7 +117,7 @@
         "bearish_divergence": true,
         "bb_touch": "none",
         "volume_climax": false,
-        "near_support": false,
+        "near_support": true,
         "near_resistance": false,
         "in_fib_zone": false
       },
