@@ -1,50 +1,50 @@
 {
   "ticker": "MRVL",
   "market": "US",
-  "last_updated": "2026-12-16T13:52:58Z",
+  "last_updated": "2026-12-16T22:28:16Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
-      "signal": "HOLD",
-      "score": 56.2,
-      "reason": "Neutral zone (56.2) | Bullish divergence detected | Candle: shooting_star (bearish)",
+      "signal": "WATCH",
+      "score": 63.0,
+      "reason": "Elevated score (63.0) but not at confirmed range low | Bullish divergence detected | Candle: morning_star (bullish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 90.0,
-        "candle_pattern": 25.0,
+        "candle_pattern": 90.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 50.0
+        "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 45.3141,
-        "stoch_k": 64.0325,
-        "stoch_d": 63.6595,
-        "macd": -7.8788,
-        "macd_signal": -11.1184,
-        "macd_hist": 3.2396,
-        "bb_upper": 163.4941,
-        "bb_mid": 145.3385,
-        "bb_lower": 127.1829,
-        "atr": 12.5844,
-        "ma50": 186.3487,
-        "ma200": 193.9003,
-        "price": 149.16,
-        "vol_ratio": 0.68,
+        "rsi": 50.7956,
+        "stoch_k": 69.1895,
+        "stoch_d": 64.8271,
+        "macd": -6.4751,
+        "macd_signal": -10.1897,
+        "macd_hist": 3.7146,
+        "bb_upper": 164.9956,
+        "bb_mid": 145.859,
+        "bb_lower": 126.7224,
+        "atr": 12.5413,
+        "ma50": 183.7928,
+        "ma200": 194.3089,
+        "price": 159.15,
+        "vol_ratio": 0.83,
         "above_ma50": false,
         "above_ma200": false
       },
       "patterns": {
         "candle": {
-          "name": "shooting_star",
-          "direction": "bearish"
+          "name": "morning_star",
+          "direction": "bullish"
         },
         "bullish_divergence": true,
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
         "near_support": false,
-        "near_resistance": false,
+        "near_resistance": true,
         "in_fib_zone": false
       },
       "trade_levels": {
@@ -60,7 +60,7 @@
       },
       "support_levels": [
         215.39,
-        135.75
+        137.95
       ],
       "resistance_levels": [
         250.52,
@@ -78,31 +78,31 @@
     },
     "weekly": {
       "signal": "HOLD",
-      "score": 50.6,
-      "reason": "Neutral zone (50.6)",
+      "score": 47.9,
+      "reason": "Neutral zone (47.9)",
       "components": {
-        "rsi_stoch": 53.1,
+        "rsi_stoch": 50.8,
         "divergence": 50.0,
         "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 50.0
+        "sr_fib": 35.0
       },
       "indicators": {
-        "rsi": 41.6423,
-        "stoch_k": 17.5441,
-        "stoch_d": 14.7238,
-        "macd": -13.6144,
-        "macd_signal": -1.6663,
-        "macd_hist": -11.9481,
-        "bb_upper": 300.611,
-        "bb_mid": 203.5397,
-        "bb_lower": 106.4684,
-        "atr": 33.4996,
-        "ma50": 173.9277,
+        "rsi": 44.012,
+        "stoch_k": 19.3598,
+        "stoch_d": 15.329,
+        "macd": -12.8175,
+        "macd_signal": -1.5069,
+        "macd_hist": -11.3106,
+        "bb_upper": 300.0291,
+        "bb_mid": 204.0392,
+        "bb_lower": 108.0493,
+        "atr": 33.581,
+        "ma50": 174.1275,
         "ma200": NaN,
-        "price": 149.16,
-        "vol_ratio": 0.35,
+        "price": 159.15,
+        "vol_ratio": 0.54,
         "above_ma50": false,
         "above_ma200": null
       },
@@ -117,7 +117,7 @@
         "volume_climax": false,
         "near_support": false,
         "near_resistance": false,
-        "in_fib_zone": false
+        "in_fib_zone": true
       },
       "trade_levels": {
         "entry": null,
@@ -149,9 +149,9 @@
     }
   },
   "yearly_trend": {
-    "bias": "bearish",
+    "bias": "volatile",
     "ma200_position": "above",
-    "structure": "downtrend (LH+LL)",
+    "structure": "expanding (HH+LL)",
     "description": "Long-term trend bias \u2014 not a reversal call"
   }
 }
