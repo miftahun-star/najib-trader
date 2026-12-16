@@ -1,51 +1,51 @@
 {
   "ticker": "KLBF.JK",
   "market": "IHSG",
-  "last_updated": "2026-12-15T22:27:26Z",
+  "last_updated": "2026-12-16T13:52:41Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
-      "signal": "HOLD",
-      "score": 44.0,
-      "reason": "Neutral zone (44.0) | Candle: evening_star (bearish)",
+      "signal": "WATCH",
+      "score": 60.5,
+      "reason": "Elevated score (60.5) but not at confirmed range low",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 50.0,
-        "candle_pattern": 10.0,
-        "bb_touch": 50.0,
+        "candle_pattern": 50.0,
+        "bb_touch": 85.0,
         "volume_climax": 50.0,
-        "sr_fib": 50.0
+        "sr_fib": 85.0
       },
       "indicators": {
-        "rsi": 45.379,
-        "stoch_k": 40.0,
-        "stoch_d": 41.4815,
-        "macd": 5.4386,
-        "macd_signal": 9.0787,
-        "macd_hist": -3.6401,
-        "bb_upper": 819.5598,
-        "bb_mid": 789.25,
-        "bb_lower": 758.9402,
-        "atr": 26.1274,
-        "ma50": 760.3,
-        "ma200": 806.2586,
-        "price": 765.0,
-        "vol_ratio": 1.13,
-        "above_ma50": true,
+        "rsi": 38.8117,
+        "stoch_k": 26.1988,
+        "stoch_d": 37.6218,
+        "macd": 1.478,
+        "macd_signal": 7.5586,
+        "macd_hist": -6.0806,
+        "bb_upper": 824.4728,
+        "bb_mid": 787.0,
+        "bb_lower": 749.5272,
+        "atr": 26.404,
+        "ma50": 760.0,
+        "ma200": 804.7065,
+        "price": 740.0,
+        "vol_ratio": 0.88,
+        "above_ma50": false,
         "above_ma200": false
       },
       "patterns": {
         "candle": {
-          "name": "evening_star",
-          "direction": "bearish"
+          "name": null,
+          "direction": null
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
-        "bb_touch": "none",
+        "bb_touch": "lower",
         "volume_climax": false,
-        "near_support": false,
+        "near_support": true,
         "near_resistance": false,
-        "in_fib_zone": false
+        "in_fib_zone": true
       },
       "trade_levels": {
         "entry": null,
@@ -59,7 +59,7 @@
         "trailing_k": 2.5
       },
       "support_levels": [
-        732.92
+        736.82
       ],
       "resistance_levels": [
         799.55
@@ -76,31 +76,31 @@
     },
     "weekly": {
       "signal": "HOLD",
-      "score": 51.0,
-      "reason": "Neutral zone (51.0) | Bullish divergence detected | Candle: bearish_engulfing (bearish)",
+      "score": 54.0,
+      "reason": "Neutral zone (54.0) | Bullish divergence detected | Candle: bearish_engulfing (bearish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 90.0,
         "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 30.0
+        "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 47.4302,
-        "stoch_k": 73.3333,
-        "stoch_d": 79.2269,
-        "macd": -16.1051,
-        "macd_signal": -28.86,
-        "macd_hist": 12.7549,
-        "bb_upper": 836.0153,
-        "bb_mid": 764.25,
-        "bb_lower": 692.4847,
-        "atr": 64.2933,
-        "ma50": 847.0712,
+        "rsi": 44.9454,
+        "stoch_k": 69.1667,
+        "stoch_d": 77.8381,
+        "macd": -18.0994,
+        "macd_signal": -29.2588,
+        "macd_hist": 11.1595,
+        "bb_upper": 835.5766,
+        "bb_mid": 763.0,
+        "bb_lower": 690.4234,
+        "atr": 65.7226,
+        "ma50": 846.5712,
         "ma200": NaN,
-        "price": 765.0,
-        "vol_ratio": 0.27,
+        "price": 740.0,
+        "vol_ratio": 0.36,
         "above_ma50": false,
         "above_ma200": null
       },
@@ -114,7 +114,7 @@
         "bb_touch": "none",
         "volume_climax": false,
         "near_support": false,
-        "near_resistance": true,
+        "near_resistance": false,
         "in_fib_zone": false
       },
       "trade_levels": {
