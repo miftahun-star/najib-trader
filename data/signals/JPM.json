@@ -1,43 +1,43 @@
 {
   "ticker": "JPM",
   "market": "US",
-  "last_updated": "2026-12-17T09:06:36Z",
+  "last_updated": "2026-12-17T19:30:09Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
-      "signal": "WATCH",
-      "score": 60.4,
-      "reason": "Elevated score (60.4) but not at confirmed range low | Candle: bullish_engulfing (bullish)",
+      "signal": "HOLD",
+      "score": 51.5,
+      "reason": "Neutral zone (51.5)",
       "components": {
-        "rsi_stoch": 71.9,
+        "rsi_stoch": 57.6,
         "divergence": 50.0,
-        "candle_pattern": 90.0,
+        "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 26.0034,
-        "stoch_k": 5.1582,
-        "stoch_d": 4.2928,
-        "macd": -9.8423,
-        "macd_signal": -7.3377,
-        "macd_hist": -2.5046,
-        "bb_upper": 334.9184,
-        "bb_mid": 313.0095,
-        "bb_lower": 291.1006,
-        "atr": 7.3913,
-        "ma50": 327.5902,
-        "ma200": 323.7052,
-        "price": 292.01,
-        "vol_ratio": 1.33,
+        "rsi": 36.6747,
+        "stoch_k": 13.8874,
+        "stoch_d": 7.7567,
+        "macd": -9.5295,
+        "macd_signal": -7.7761,
+        "macd_hist": -1.7534,
+        "bb_upper": 333.768,
+        "bb_mid": 311.8255,
+        "bb_lower": 289.883,
+        "atr": 7.5451,
+        "ma50": 327.0072,
+        "ma200": 323.7321,
+        "price": 300.43,
+        "vol_ratio": 0.55,
         "above_ma50": false,
         "above_ma200": false
       },
       "patterns": {
         "candle": {
-          "name": "bullish_engulfing",
-          "direction": "bullish"
+          "name": null,
+          "direction": null
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
@@ -78,32 +78,32 @@
       }
     },
     "weekly": {
-      "signal": "WATCH",
-      "score": 63.4,
-      "reason": "Elevated score (63.4) but not at confirmed range low",
+      "signal": "HOLD",
+      "score": 54.9,
+      "reason": "Neutral zone (54.9)",
       "components": {
-        "rsi_stoch": 64.4,
+        "rsi_stoch": 59.5,
         "divergence": 50.0,
         "candle_pattern": 50.0,
-        "bb_touch": 85.0,
+        "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 85.0
+        "sr_fib": 70.0
       },
       "indicators": {
-        "rsi": 35.7396,
-        "stoch_k": 8.47,
-        "stoch_d": 13.0728,
-        "macd": -4.7082,
-        "macd_signal": 1.7008,
-        "macd_hist": -6.409,
-        "bb_upper": 374.2311,
-        "bb_mid": 336.1033,
-        "bb_lower": 297.9755,
+        "rsi": 38.2537,
+        "stoch_k": 12.3839,
+        "stoch_d": 14.3774,
+        "macd": -4.0365,
+        "macd_signal": 1.8351,
+        "macd_hist": -5.8716,
+        "bb_upper": 372.7401,
+        "bb_mid": 336.5243,
+        "bb_lower": 300.3085,
         "atr": 16.1916,
-        "ma50": 319.7859,
+        "ma50": 319.9543,
         "ma200": NaN,
-        "price": 292.01,
-        "vol_ratio": 1.14,
+        "price": 300.43,
+        "vol_ratio": 1.26,
         "above_ma50": false,
         "above_ma200": null
       },
@@ -114,11 +114,11 @@
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
-        "bb_touch": "lower",
+        "bb_touch": "none",
         "volume_climax": false,
         "near_support": true,
         "near_resistance": false,
-        "in_fib_zone": true
+        "in_fib_zone": false
       },
       "trade_levels": {
         "entry": null,
@@ -152,7 +152,7 @@
   },
   "yearly_trend": {
     "bias": "volatile",
-    "ma200_position": "below",
+    "ma200_position": "above",
     "structure": "expanding (HH+LL)",
     "description": "Long-term trend bias \u2014 not a reversal call"
   }
