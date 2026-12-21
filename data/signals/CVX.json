@@ -1,36 +1,36 @@
 {
   "ticker": "CVX",
   "market": "US",
-  "last_updated": "2026-12-21T09:57:35Z",
+  "last_updated": "2026-12-21T22:19:42Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
       "signal": "HOLD",
-      "score": 56.0,
-      "reason": "Neutral zone (56.0)",
+      "score": 47.8,
+      "reason": "Neutral zone (47.8)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 50.0,
         "candle_pattern": 50.0,
         "bb_touch": 50.0,
-        "volume_climax": 80.0,
-        "sr_fib": 70.0
+        "volume_climax": 50.0,
+        "sr_fib": 35.0
       },
       "indicators": {
-        "rsi": 41.3827,
-        "stoch_k": 22.8512,
-        "stoch_d": 12.3719,
-        "macd": -4.5657,
-        "macd_signal": -3.2677,
-        "macd_hist": -1.298,
-        "bb_upper": 222.1041,
-        "bb_mid": 206.8195,
-        "bb_lower": 191.5349,
-        "atr": 4.523,
-        "ma50": 214.0446,
-        "ma200": 195.8941,
-        "price": 200.57,
-        "vol_ratio": 2.39,
+        "rsi": 46.7884,
+        "stoch_k": 36.8274,
+        "stoch_d": 23.4451,
+        "macd": -4.054,
+        "macd_signal": -3.425,
+        "macd_hist": -0.629,
+        "bb_upper": 221.9218,
+        "bb_mid": 206.6155,
+        "bb_lower": 191.3092,
+        "atr": 4.4878,
+        "ma50": 213.9257,
+        "ma200": 195.9903,
+        "price": 204.29,
+        "vol_ratio": 0.76,
         "above_ma50": false,
         "above_ma200": true
       },
@@ -42,10 +42,10 @@
         "bullish_divergence": false,
         "bearish_divergence": false,
         "bb_touch": "none",
-        "volume_climax": true,
+        "volume_climax": false,
         "near_support": true,
-        "near_resistance": false,
-        "in_fib_zone": false
+        "near_resistance": true,
+        "in_fib_zone": true
       },
       "trade_levels": {
         "entry": null,
@@ -78,45 +78,45 @@
     },
     "weekly": {
       "signal": "WATCH",
-      "score": 66.8,
-      "reason": "Elevated score (66.8) but not at confirmed range low | Bullish divergence detected | Candle: hammer (bullish)",
+      "score": 60.4,
+      "reason": "Elevated score (60.4) but not at confirmed range low | Bullish divergence detected",
       "components": {
-        "rsi_stoch": 50.0,
+        "rsi_stoch": 51.9,
         "divergence": 90.0,
-        "candle_pattern": 75.0,
+        "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 70.0
+        "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 48.8133,
-        "stoch_k": 20.4208,
-        "stoch_d": 28.1534,
-        "macd": 5.5238,
-        "macd_signal": 8.3603,
-        "macd_hist": -2.8365,
-        "bb_upper": 232.1962,
-        "bb_mid": 208.8951,
-        "bb_lower": 185.5941,
-        "atr": 11.4416,
-        "ma50": 191.7621,
+        "rsi": 50.8766,
+        "stoch_k": 18.4742,
+        "stoch_d": 21.933,
+        "macd": 4.7631,
+        "macd_signal": 7.6405,
+        "macd_hist": -2.8773,
+        "bb_upper": 230.0934,
+        "bb_mid": 209.9385,
+        "bb_lower": 189.7836,
+        "atr": 10.9122,
+        "ma50": 192.7198,
         "ma200": NaN,
-        "price": 200.57,
-        "vol_ratio": 1.37,
+        "price": 204.29,
+        "vol_ratio": 0.16,
         "above_ma50": true,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": "hammer",
-          "direction": "bullish"
+          "name": null,
+          "direction": null
         },
         "bullish_divergence": true,
         "bearish_divergence": true,
         "bb_touch": "none",
         "volume_climax": false,
         "near_support": true,
-        "near_resistance": false,
+        "near_resistance": true,
         "in_fib_zone": false
       },
       "trade_levels": {
@@ -132,7 +132,6 @@
       },
       "support_levels": [
         140.38,
-        167.59,
         201.72
       ],
       "resistance_levels": [
@@ -151,9 +150,9 @@
     }
   },
   "yearly_trend": {
-    "bias": "bullish",
+    "bias": "volatile",
     "ma200_position": "above",
-    "structure": "uptrend (HH+HL)",
+    "structure": "expanding (HH+LL)",
     "description": "Long-term trend bias \u2014 not a reversal call"
   }
 }

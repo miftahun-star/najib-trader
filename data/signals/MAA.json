@@ -1,43 +1,43 @@
 {
   "ticker": "MAA",
   "market": "US",
-  "last_updated": "2026-12-21T09:57:40Z",
+  "last_updated": "2026-12-21T22:19:47Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
       "signal": "HOLD",
-      "score": 47.0,
-      "reason": "Neutral zone (47.0)",
+      "score": 53.0,
+      "reason": "Neutral zone (53.0) | Candle: bullish_engulfing (bullish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 50.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 90.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 50.6077,
-        "stoch_k": 61.7711,
-        "stoch_d": 60.5949,
-        "macd": -0.0372,
-        "macd_signal": -0.2181,
-        "macd_hist": 0.181,
-        "bb_upper": 119.299,
-        "bb_mid": 116.38,
-        "bb_lower": 113.461,
-        "atr": 2.14,
-        "ma50": 117.0882,
-        "ma200": 124.0037,
-        "price": 117.0,
-        "vol_ratio": 1.26,
-        "above_ma50": false,
+        "rsi": 55.3812,
+        "stoch_k": 69.4024,
+        "stoch_d": 63.4749,
+        "macd": 0.089,
+        "macd_signal": -0.1567,
+        "macd_hist": 0.2457,
+        "bb_upper": 119.1978,
+        "bb_mid": 116.6515,
+        "bb_lower": 114.1052,
+        "atr": 2.1354,
+        "ma50": 117.1487,
+        "ma200": 123.9556,
+        "price": 118.34,
+        "vol_ratio": 0.67,
+        "above_ma50": true,
         "above_ma200": false
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "bullish_engulfing",
+          "direction": "bullish"
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
@@ -60,7 +60,7 @@
       },
       "support_levels": [
         114.04,
-        128.97
+        128.61
       ],
       "resistance_levels": [
         118.45,
@@ -78,38 +78,38 @@
     },
     "weekly": {
       "signal": "WATCH",
-      "score": 63.0,
-      "reason": "Elevated score (63.0) but not at confirmed range low | Bullish divergence detected",
+      "score": 69.0,
+      "reason": "Elevated score (69.0) but not at confirmed range low | Bullish divergence detected | Candle: morning_star (bullish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 90.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 90.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 70.0
       },
       "indicators": {
-        "rsi": 43.9246,
-        "stoch_k": 34.3606,
-        "stoch_d": 29.2931,
-        "macd": -3.0475,
-        "macd_signal": -2.9946,
-        "macd_hist": -0.0529,
-        "bb_upper": 132.5726,
-        "bb_mid": 120.3342,
-        "bb_lower": 108.0958,
-        "atr": 5.2532,
-        "ma50": 124.9126,
+        "rsi": 46.0353,
+        "stoch_k": 38.2241,
+        "stoch_d": 34.1806,
+        "macd": -2.79,
+        "macd_signal": -2.9538,
+        "macd_hist": 0.1639,
+        "bb_upper": 130.2504,
+        "bb_mid": 119.5925,
+        "bb_lower": 108.9346,
+        "atr": 5.0261,
+        "ma50": 124.6896,
         "ma200": NaN,
-        "price": 117.0,
-        "vol_ratio": 1.19,
+        "price": 118.34,
+        "vol_ratio": 0.2,
         "above_ma50": false,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "morning_star",
+          "direction": "bullish"
         },
         "bullish_divergence": true,
         "bearish_divergence": false,
@@ -131,7 +131,8 @@
         "trailing_k": 2.5
       },
       "support_levels": [
-        119.03,
+        114.98,
+        127.13,
         135.18
       ],
       "resistance_levels": [
@@ -150,9 +151,9 @@
     }
   },
   "yearly_trend": {
-    "bias": "bearish",
+    "bias": "consolidating",
     "ma200_position": "below",
-    "structure": "downtrend (LH+LL)",
+    "structure": "contracting (LH+HL)",
     "description": "Long-term trend bias \u2014 not a reversal call"
   }
 }
