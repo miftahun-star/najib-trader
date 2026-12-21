@@ -1,50 +1,50 @@
 {
   "ticker": "VEEV",
   "market": "US",
-  "last_updated": "2026-12-21T09:57:44Z",
+  "last_updated": "2026-12-21T22:19:51Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
       "signal": "HOLD",
-      "score": 59.8,
-      "reason": "Neutral zone (59.8) | Candle: bullish_engulfing (bullish)",
+      "score": 49.2,
+      "reason": "Neutral zone (49.2)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 50.0,
-        "candle_pattern": 90.0,
+        "candle_pattern": 50.0,
         "bb_touch": 50.0,
-        "volume_climax": 65.0,
-        "sr_fib": 65.0
+        "volume_climax": 50.0,
+        "sr_fib": 45.0
       },
       "indicators": {
-        "rsi": 44.9104,
-        "stoch_k": 56.8139,
-        "stoch_d": 52.9609,
-        "macd": -5.8593,
-        "macd_signal": -6.3888,
-        "macd_hist": 0.5296,
-        "bb_upper": 280.1984,
-        "bb_mid": 269.9555,
-        "bb_lower": 259.7126,
-        "atr": 9.6961,
-        "ma50": 291.4196,
-        "ma200": 224.0996,
-        "price": 270.53,
-        "vol_ratio": 1.69,
+        "rsi": 43.5549,
+        "stoch_k": 58.7543,
+        "stoch_d": 55.5631,
+        "macd": -5.479,
+        "macd_signal": -6.2069,
+        "macd_hist": 0.7279,
+        "bb_upper": 280.1963,
+        "bb_mid": 270.0905,
+        "bb_lower": 259.9847,
+        "atr": 9.5331,
+        "ma50": 290.8754,
+        "ma200": 224.4668,
+        "price": 268.92,
+        "vol_ratio": 0.56,
         "above_ma50": false,
         "above_ma200": true
       },
       "patterns": {
         "candle": {
-          "name": "bullish_engulfing",
-          "direction": "bullish"
+          "name": null,
+          "direction": null
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
         "near_support": false,
-        "near_resistance": false,
+        "near_resistance": true,
         "in_fib_zone": true
       },
       "trade_levels": {
@@ -59,21 +59,22 @@
         "trailing_k": 2.5
       },
       "support_levels": [
-        258.38,
+        258.19,
         240.64
       ],
       "resistance_levels": [
-        284.67,
-        253.49
+        291.38,
+        253.49,
+        274.61
       ],
       "fib_levels": {
         "0.0": 325.99,
-        "23.6": 295.47,
-        "38.2": 276.59,
-        "50.0": 261.33,
-        "61.8": 246.07,
-        "78.6": 224.34,
-        "100.0": 196.67
+        "23.6": 296.02,
+        "38.2": 277.48,
+        "50.0": 262.5,
+        "61.8": 247.52,
+        "78.6": 226.18,
+        "100.0": 199.01
       }
     },
     "weekly": {
@@ -89,20 +90,20 @@
         "sr_fib": 70.0
       },
       "indicators": {
-        "rsi": 53.8823,
-        "stoch_k": 33.0105,
-        "stoch_d": 34.44,
-        "macd": 16.2607,
-        "macd_signal": 21.5687,
-        "macd_hist": -5.308,
-        "bb_upper": 325.8457,
-        "bb_mid": 277.2985,
-        "bb_lower": 228.7513,
-        "atr": 21.986,
-        "ma50": 219.924,
+        "rsi": 53.2959,
+        "stoch_k": 30.695,
+        "stoch_d": 32.6647,
+        "macd": 14.4534,
+        "macd_signal": 20.1496,
+        "macd_hist": -5.6963,
+        "bb_upper": 322.7455,
+        "bb_mid": 279.221,
+        "bb_lower": 235.6965,
+        "atr": 20.9452,
+        "ma50": 220.5,
         "ma200": NaN,
-        "price": 270.53,
-        "vol_ratio": 0.96,
+        "price": 268.92,
+        "vol_ratio": 0.11,
         "above_ma50": true,
         "above_ma200": null
       },
@@ -131,9 +132,9 @@
         "trailing_k": 2.5
       },
       "support_levels": [
+        258.5,
         155.53,
-        210.11,
-        263.88
+        210.11
       ],
       "resistance_levels": [
         302.76,
@@ -152,9 +153,9 @@
     }
   },
   "yearly_trend": {
-    "bias": "consolidating",
+    "bias": "bearish",
     "ma200_position": "above",
-    "structure": "contracting (LH+HL)",
+    "structure": "downtrend (LH+LL)",
     "description": "Long-term trend bias \u2014 not a reversal call"
   }
 }
