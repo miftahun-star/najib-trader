@@ -1,43 +1,43 @@
 {
   "ticker": "AMRT.JK",
   "market": "IHSG",
-  "last_updated": "2026-12-25T20:21:40Z",
+  "last_updated": "2026-12-28T10:41:34Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
-      "signal": "HOLD",
-      "score": 43.9,
-      "reason": "Neutral zone (43.9)",
+      "signal": "WATCH",
+      "score": 39.2,
+      "reason": "Depressed score (39.2) but not at confirmed range high | Candle: bearish_engulfing (bearish)",
       "components": {
-        "rsi_stoch": 45.7,
+        "rsi_stoch": 40.9,
         "divergence": 50.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 15.0
+        "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 57.9673,
-        "stoch_k": 83.4127,
-        "stoch_d": 55.7672,
-        "macd": 0.1333,
-        "macd_signal": -5.3898,
-        "macd_hist": 5.5231,
-        "bb_upper": 1097.6243,
-        "bb_mid": 1041.0,
-        "bb_lower": 984.3757,
-        "atr": 36.9938,
-        "ma50": 1024.2,
-        "ma200": 1270.8846,
-        "price": 1085.0,
-        "vol_ratio": 0.77,
+        "rsi": 52.2865,
+        "stoch_k": 87.3016,
+        "stoch_d": 75.5159,
+        "macd": 1.2708,
+        "macd_signal": -4.0577,
+        "macd_hist": 5.3285,
+        "bb_upper": 1098.4487,
+        "bb_mid": 1041.5,
+        "bb_lower": 984.5513,
+        "atr": 37.2085,
+        "ma50": 1020.5,
+        "ma200": 1267.916,
+        "price": 1055.0,
+        "vol_ratio": 0.39,
         "above_ma50": true,
         "above_ma200": false
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "bearish_engulfing",
+          "direction": "bearish"
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
@@ -45,7 +45,7 @@
         "volume_climax": false,
         "near_support": false,
         "near_resistance": true,
-        "in_fib_zone": true
+        "in_fib_zone": false
       },
       "trade_levels": {
         "entry": null,
@@ -78,39 +78,39 @@
       }
     },
     "weekly": {
-      "signal": "WATCH",
-      "score": 66.0,
-      "reason": "Elevated score (66.0) but not at confirmed range low | Bullish divergence detected | Candle: bullish_engulfing (bullish)",
+      "signal": "HOLD",
+      "score": 60.0,
+      "reason": "Neutral zone (60.0) | Bullish divergence detected",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 90.0,
-        "candle_pattern": 90.0,
+        "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 43.4275,
-        "stoch_k": 39.7884,
-        "stoch_d": 38.8625,
-        "macd": -95.6575,
-        "macd_signal": -101.5253,
-        "macd_hist": 5.8678,
-        "bb_upper": 1445.1526,
-        "bb_mid": 1151.8915,
-        "bb_lower": 858.6304,
-        "atr": 114.9289,
-        "ma50": 1330.6419,
+        "rsi": 41.7508,
+        "stoch_k": 40.7999,
+        "stoch_d": 39.5157,
+        "macd": -90.6343,
+        "macd_signal": -99.3672,
+        "macd_hist": 8.7329,
+        "bb_upper": 1416.9861,
+        "bb_mid": 1136.9361,
+        "bb_lower": 856.8861,
+        "atr": 109.5726,
+        "ma50": 1313.7826,
         "ma200": NaN,
-        "price": 1085.0,
-        "vol_ratio": 0.32,
+        "price": 1055.0,
+        "vol_ratio": 0.05,
         "above_ma50": false,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": "bullish_engulfing",
-          "direction": "bullish"
+          "name": null,
+          "direction": null
         },
         "bullish_divergence": true,
         "bearish_divergence": false,
@@ -152,9 +152,9 @@
     }
   },
   "yearly_trend": {
-    "bias": "bearish",
+    "bias": "consolidating",
     "ma200_position": "below",
-    "structure": "downtrend (LH+LL)",
+    "structure": "contracting (LH+HL)",
     "description": "Long-term trend bias \u2014 not a reversal call"
   }
 }

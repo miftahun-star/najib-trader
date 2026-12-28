@@ -1,45 +1,45 @@
 {
   "ticker": "ICBP.JK",
   "market": "IHSG",
-  "last_updated": "2026-12-25T20:21:37Z",
+  "last_updated": "2026-12-28T10:41:33Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
-      "signal": "WATCH",
-      "score": 62.2,
-      "reason": "Elevated score (62.2) but not at confirmed range low | Bullish divergence detected",
+      "signal": "HOLD",
+      "score": 48.5,
+      "reason": "Neutral zone (48.5) | Candle: shooting_star (bearish)",
       "components": {
         "rsi_stoch": 50.0,
-        "divergence": 90.0,
-        "candle_pattern": 50.0,
+        "divergence": 50.0,
+        "candle_pattern": 25.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 65.0
       },
       "indicators": {
-        "rsi": 50.0177,
-        "stoch_k": 40.7407,
-        "stoch_d": 30.8642,
-        "macd": 18.583,
-        "macd_signal": 76.7547,
-        "macd_hist": -58.1716,
-        "bb_upper": 7471.5978,
-        "bb_mid": 7073.75,
-        "bb_lower": 6675.9022,
-        "atr": 191.6689,
-        "ma50": 6620.0,
-        "ma200": 6830.1397,
-        "price": 6925.0,
+        "rsi": 47.8316,
+        "stoch_k": 41.9753,
+        "stoch_d": 38.2716,
+        "macd": 11.4167,
+        "macd_signal": 63.6871,
+        "macd_hist": -52.2704,
+        "bb_upper": 7465.6833,
+        "bb_mid": 7060.0,
+        "bb_lower": 6654.3167,
+        "atr": 194.0497,
+        "ma50": 6618.5,
+        "ma200": 6826.5262,
+        "price": 6875.0,
         "vol_ratio": 0.65,
         "above_ma50": true,
         "above_ma200": true
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "shooting_star",
+          "direction": "bearish"
         },
-        "bullish_divergence": true,
+        "bullish_divergence": false,
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
@@ -79,38 +79,38 @@
     },
     "weekly": {
       "signal": "HOLD",
-      "score": 57.0,
-      "reason": "Neutral zone (57.0) | Bullish divergence detected",
+      "score": 53.2,
+      "reason": "Neutral zone (53.2) | Bullish divergence detected | Candle: shooting_star (bearish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 90.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 25.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 50.5521,
-        "stoch_k": 76.8122,
-        "stoch_d": 74.2503,
-        "macd": -35.6552,
-        "macd_signal": -97.6208,
-        "macd_hist": 61.9656,
-        "bb_upper": 8036.5843,
-        "bb_mid": 6887.5,
-        "bb_lower": 5738.4157,
-        "atr": 481.6848,
-        "ma50": 6956.3416,
+        "rsi": 49.8676,
+        "stoch_k": 76.3158,
+        "stoch_d": 75.6807,
+        "macd": -30.308,
+        "macd_signal": -84.1383,
+        "macd_hist": 53.8303,
+        "bb_upper": 7950.3495,
+        "bb_mid": 6851.25,
+        "bb_lower": 5752.1505,
+        "atr": 463.3415,
+        "ma50": 6939.0026,
         "ma200": NaN,
-        "price": 6925.0,
-        "vol_ratio": 0.41,
+        "price": 6875.0,
+        "vol_ratio": 0.09,
         "above_ma50": false,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "shooting_star",
+          "direction": "bearish"
         },
         "bullish_divergence": true,
         "bearish_divergence": false,
@@ -133,11 +133,11 @@
       },
       "support_levels": [
         8022.45,
-        9265.82,
-        5549.13
+        5549.13,
+        9461.47
       ],
       "resistance_levels": [
-        7228.69,
+        7246.52,
         10865.88,
         8135.45
       ],
@@ -153,9 +153,9 @@
     }
   },
   "yearly_trend": {
-    "bias": "volatile",
+    "bias": "bullish",
     "ma200_position": "below",
-    "structure": "expanding (HH+LL)",
+    "structure": "uptrend (HH+HL)",
     "description": "Long-term trend bias \u2014 not a reversal call"
   }
 }
