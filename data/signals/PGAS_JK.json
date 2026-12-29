@@ -1,43 +1,43 @@
 {
   "ticker": "PGAS.JK",
   "market": "IHSG",
-  "last_updated": "2026-12-29T00:01:22Z",
+  "last_updated": "2026-12-29T10:18:12Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
       "signal": "HOLD",
-      "score": 50.8,
-      "reason": "Neutral zone (50.8) | Candle: hammer (bullish)",
+      "score": 41.0,
+      "reason": "Neutral zone (41.0) | Candle: bearish_engulfing (bearish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 50.0,
-        "candle_pattern": 75.0,
+        "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 54.5552,
-        "stoch_k": 51.5152,
-        "stoch_d": 45.6876,
-        "macd": 16.4475,
-        "macd_signal": 23.269,
-        "macd_hist": -6.8215,
-        "bb_upper": 1633.2703,
-        "bb_mid": 1576.25,
-        "bb_lower": 1519.2297,
-        "atr": 40.0765,
-        "ma50": 1480.0,
-        "ma200": 1571.9314,
-        "price": 1575.0,
-        "vol_ratio": 0.37,
+        "rsi": 51.6507,
+        "stoch_k": 42.4242,
+        "stoch_d": 46.3481,
+        "macd": 14.5324,
+        "macd_signal": 21.5217,
+        "macd_hist": -6.9893,
+        "bb_upper": 1632.2596,
+        "bb_mid": 1577.25,
+        "bb_lower": 1522.2404,
+        "atr": 40.7853,
+        "ma50": 1487.4,
+        "ma200": 1568.654,
+        "price": 1560.0,
+        "vol_ratio": 0.47,
         "above_ma50": true,
-        "above_ma200": true
+        "above_ma200": false
       },
       "patterns": {
         "candle": {
-          "name": "hammer",
-          "direction": "bullish"
+          "name": "bearish_engulfing",
+          "direction": "bearish"
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
@@ -62,7 +62,7 @@
         1498.89
       ],
       "resistance_levels": [
-        1555.71,
+        1560.83,
         1445.0,
         1636.67
       ],
@@ -78,44 +78,44 @@
     },
     "weekly": {
       "signal": "HOLD",
-      "score": 52.8,
-      "reason": "Neutral zone (52.8) | Candle: hammer (bullish)",
+      "score": 40.3,
+      "reason": "Neutral zone (40.3) | Candle: bearish_engulfing (bearish)",
       "components": {
-        "rsi_stoch": 45.2,
+        "rsi_stoch": 46.4,
         "divergence": 50.0,
-        "candle_pattern": 75.0,
+        "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 50.0
+        "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 54.0112,
-        "stoch_k": 83.8095,
-        "stoch_d": 84.6561,
-        "macd": 1.1732,
-        "macd_signal": -25.9112,
-        "macd_hist": 27.0844,
-        "bb_upper": 1686.6689,
-        "bb_mid": 1477.75,
-        "bb_lower": 1268.8311,
-        "atr": 97.8979,
-        "ma50": 1629.5631,
+        "rsi": 52.9321,
+        "stoch_k": 82.8571,
+        "stoch_d": 84.3386,
+        "macd": -0.0234,
+        "macd_signal": -26.1506,
+        "macd_hist": 26.1271,
+        "bb_upper": 1684.5521,
+        "bb_mid": 1477.0,
+        "bb_lower": 1269.4479,
+        "atr": 100.3991,
+        "ma50": 1629.2631,
         "ma200": NaN,
-        "price": 1575.0,
-        "vol_ratio": 0.05,
+        "price": 1560.0,
+        "vol_ratio": 0.12,
         "above_ma50": false,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": "hammer",
-          "direction": "bullish"
+          "name": "bearish_engulfing",
+          "direction": "bearish"
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
-        "near_support": true,
+        "near_support": false,
         "near_resistance": true,
         "in_fib_zone": false
       },
@@ -151,7 +151,7 @@
   },
   "yearly_trend": {
     "bias": "bullish",
-    "ma200_position": "above",
+    "ma200_position": "below",
     "structure": "uptrend (HH+HL)",
     "description": "Long-term trend bias \u2014 not a reversal call"
   }
