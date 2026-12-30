@@ -1,43 +1,43 @@
 {
   "ticker": "OTIS",
   "market": "US",
-  "last_updated": "2026-12-30T10:10:13Z",
+  "last_updated": "2026-12-30T21:00:28Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
-      "signal": "HOLD",
-      "score": 40.8,
-      "reason": "Neutral zone (40.8) | Bearish divergence detected | Candle: bullish_engulfing (bullish)",
+      "signal": "WATCH",
+      "score": 37.0,
+      "reason": "Depressed score (37.0) but not at confirmed range high | Bearish divergence detected",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 10.0,
-        "candle_pattern": 90.0,
+        "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 15.0
+        "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 44.2157,
-        "stoch_k": 42.0817,
-        "stoch_d": 33.7411,
-        "macd": -1.3356,
-        "macd_signal": -1.4008,
-        "macd_hist": 0.0652,
-        "bb_upper": 80.2062,
-        "bb_mid": 72.641,
-        "bb_lower": 65.0758,
-        "atr": 1.4377,
-        "ma50": 74.8587,
-        "ma200": 72.7516,
-        "price": 71.58,
-        "vol_ratio": 0.51,
+        "rsi": 36.9842,
+        "stoch_k": 45.1462,
+        "stoch_d": 39.7018,
+        "macd": -1.3649,
+        "macd_signal": -1.3937,
+        "macd_hist": 0.0287,
+        "bb_upper": 79.3736,
+        "bb_mid": 72.2072,
+        "bb_lower": 65.0409,
+        "atr": 1.4782,
+        "ma50": 74.8399,
+        "ma200": 72.6894,
+        "price": 69.695,
+        "vol_ratio": 0.45,
         "above_ma50": false,
         "above_ma200": false
       },
       "patterns": {
         "candle": {
-          "name": "bullish_engulfing",
-          "direction": "bullish"
+          "name": null,
+          "direction": null
         },
         "bullish_divergence": false,
         "bearish_divergence": true,
@@ -45,7 +45,7 @@
         "volume_climax": false,
         "near_support": false,
         "near_resistance": true,
-        "in_fib_zone": true
+        "in_fib_zone": false
       },
       "trade_levels": {
         "entry": null,
@@ -89,20 +89,20 @@
         "sr_fib": 70.0
       },
       "indicators": {
-        "rsi": 46.9117,
-        "stoch_k": 41.8422,
-        "stoch_d": 46.0569,
-        "macd": -0.3069,
-        "macd_signal": -0.3298,
-        "macd_hist": 0.0229,
-        "bb_upper": 81.2542,
-        "bb_mid": 71.9598,
-        "bb_lower": 62.6655,
-        "atr": 3.7701,
-        "ma50": 75.0726,
+        "rsi": 44.0362,
+        "stoch_k": 38.2526,
+        "stoch_d": 44.8604,
+        "macd": -0.4573,
+        "macd_signal": -0.3599,
+        "macd_hist": -0.0974,
+        "bb_upper": 81.2142,
+        "bb_mid": 71.8656,
+        "bb_lower": 62.5169,
+        "atr": 3.8619,
+        "ma50": 75.0349,
         "ma200": NaN,
-        "price": 71.58,
-        "vol_ratio": 0.18,
+        "price": 69.695,
+        "vol_ratio": 0.26,
         "above_ma50": false,
         "above_ma200": null
       },
@@ -131,11 +131,11 @@
         "trailing_k": 2.5
       },
       "support_levels": [
-        83.42,
+        84.58,
         68.4
       ],
       "resistance_levels": [
-        94.64,
+        93.26,
         80.83
       ],
       "fib_levels": {

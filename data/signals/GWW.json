@@ -1,37 +1,37 @@
 {
   "ticker": "GWW",
   "market": "US",
-  "last_updated": "2026-12-30T10:10:18Z",
+  "last_updated": "2026-12-30T21:00:31Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
       "signal": "HOLD",
-      "score": 50.0,
-      "reason": "Neutral zone (50.0)",
+      "score": 47.0,
+      "reason": "Neutral zone (47.0)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 50.0,
         "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 50.0
+        "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 52.7878,
-        "stoch_k": 53.1115,
-        "stoch_d": 47.1954,
-        "macd": 1.1744,
-        "macd_signal": 2.1756,
-        "macd_hist": -1.0012,
-        "bb_upper": 1479.5882,
-        "bb_mid": 1432.191,
-        "bb_lower": 1384.7938,
-        "atr": 27.7441,
-        "ma50": 1418.2538,
-        "ma200": 1296.9838,
-        "price": 1433.09,
-        "vol_ratio": 0.8,
-        "above_ma50": true,
+        "rsi": 48.7691,
+        "stoch_k": 52.8416,
+        "stoch_d": 51.0206,
+        "macd": 0.5923,
+        "macd_signal": 1.859,
+        "macd_hist": -1.2667,
+        "bb_upper": 1478.7704,
+        "bb_mid": 1431.1523,
+        "bb_lower": 1383.5342,
+        "atr": 27.226,
+        "ma50": 1420.3158,
+        "ma200": 1298.806,
+        "price": 1418.885,
+        "vol_ratio": 0.44,
+        "above_ma50": false,
         "above_ma200": true
       },
       "patterns": {
@@ -44,7 +44,7 @@
         "bb_touch": "none",
         "volume_climax": false,
         "near_support": false,
-        "near_resistance": false,
+        "near_resistance": true,
         "in_fib_zone": false
       },
       "trade_levels": {
@@ -66,7 +66,8 @@
       "resistance_levels": [
         1338.88,
         1510.49,
-        1295.93
+        1295.93,
+        1442.26
       ],
       "fib_levels": {
         "0.0": 1518.78,
@@ -80,38 +81,38 @@
     },
     "weekly": {
       "signal": "HOLD",
-      "score": 60.0,
-      "reason": "Neutral zone (60.0) | Bullish divergence detected",
+      "score": 54.0,
+      "reason": "Neutral zone (54.0) | Bullish divergence detected | Candle: bearish_engulfing (bearish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 90.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 58.7019,
-        "stoch_k": 69.2169,
-        "stoch_d": 70.4708,
-        "macd": 49.5202,
-        "macd_signal": 48.2168,
-        "macd_hist": 1.3034,
-        "bb_upper": 1515.4317,
-        "bb_mid": 1361.7026,
-        "bb_lower": 1207.9734,
-        "atr": 66.3871,
-        "ma50": 1272.7027,
+        "rsi": 57.0439,
+        "stoch_k": 67.5533,
+        "stoch_d": 69.9162,
+        "macd": 48.387,
+        "macd_signal": 47.9902,
+        "macd_hist": 0.3968,
+        "bb_upper": 1513.4588,
+        "bb_mid": 1360.9923,
+        "bb_lower": 1208.5258,
+        "atr": 66.8444,
+        "ma50": 1272.4186,
         "ma200": NaN,
-        "price": 1433.09,
-        "vol_ratio": 0.31,
+        "price": 1418.885,
+        "vol_ratio": 0.4,
         "above_ma50": true,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "bearish_engulfing",
+          "direction": "bearish"
         },
         "bullish_divergence": true,
         "bearish_divergence": true,

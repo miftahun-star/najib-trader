@@ -1,51 +1,51 @@
 {
   "ticker": "CPT",
   "market": "US",
-  "last_updated": "2026-12-30T10:10:04Z",
+  "last_updated": "2026-12-30T21:00:23Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
-      "signal": "WATCH",
-      "score": 38.9,
-      "reason": "Depressed score (38.9) but not at confirmed range high | Candle: bearish_engulfing (bearish)",
+      "signal": "HOLD",
+      "score": 47.0,
+      "reason": "Neutral zone (47.0)",
       "components": {
-        "rsi_stoch": 35.5,
+        "rsi_stoch": 50.0,
         "divergence": 50.0,
-        "candle_pattern": 10.0,
+        "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 35.0
+        "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 61.7692,
-        "stoch_k": 91.5659,
-        "stoch_d": 95.6442,
-        "macd": 0.8614,
-        "macd_signal": 0.2531,
-        "macd_hist": 0.6084,
-        "bb_upper": 101.7131,
-        "bb_mid": 97.8763,
-        "bb_lower": 94.0394,
-        "atr": 1.66,
-        "ma50": 98.3157,
-        "ma200": 101.9389,
-        "price": 100.92,
-        "vol_ratio": 0.64,
+        "rsi": 53.7544,
+        "stoch_k": 78.29,
+        "stoch_d": 89.0563,
+        "macd": 0.8029,
+        "macd_signal": 0.363,
+        "macd_hist": 0.4399,
+        "bb_upper": 101.8527,
+        "bb_mid": 97.9916,
+        "bb_lower": 94.1304,
+        "atr": 1.6785,
+        "ma50": 98.3656,
+        "ma200": 101.952,
+        "price": 99.28,
+        "vol_ratio": 0.35,
         "above_ma50": true,
         "above_ma200": false
       },
       "patterns": {
         "candle": {
-          "name": "bearish_engulfing",
-          "direction": "bearish"
+          "name": null,
+          "direction": null
         },
         "bullish_divergence": false,
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
         "near_support": false,
-        "near_resistance": false,
-        "in_fib_zone": true
+        "near_resistance": true,
+        "in_fib_zone": false
       },
       "trade_levels": {
         "entry": null,
@@ -59,50 +59,49 @@
         "trailing_k": 2.5
       },
       "support_levels": [
-        95.42,
-        105.0
+        95.42
       ],
       "resistance_levels": [
         98.61,
         105.58
       ],
       "fib_levels": {
-        "0.0": 109.74,
-        "23.6": 105.99,
-        "38.2": 103.67,
-        "50.0": 101.8,
-        "61.8": 99.93,
-        "78.6": 97.26,
+        "0.0": 109.1,
+        "23.6": 105.51,
+        "38.2": 103.28,
+        "50.0": 101.48,
+        "61.8": 99.69,
+        "78.6": 97.13,
         "100.0": 93.87
       }
     },
     "weekly": {
-      "signal": "HOLD",
-      "score": 60.0,
-      "reason": "Neutral zone (60.0) | Bullish divergence detected",
+      "signal": "WATCH",
+      "score": 63.0,
+      "reason": "Elevated score (63.0) but not at confirmed range low | Bullish divergence detected",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 90.0,
         "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 50.0
+        "sr_fib": 70.0
       },
       "indicators": {
-        "rsi": 51.1281,
-        "stoch_k": 51.7023,
-        "stoch_d": 38.25,
-        "macd": -1.2451,
-        "macd_signal": -1.6197,
-        "macd_hist": 0.3746,
-        "bb_upper": 105.0475,
-        "bb_mid": 98.9295,
-        "bb_lower": 92.8115,
-        "atr": 4.1777,
-        "ma50": 102.024,
+        "rsi": 48.4085,
+        "stoch_k": 46.9826,
+        "stoch_d": 36.6768,
+        "macd": -1.376,
+        "macd_signal": -1.6459,
+        "macd_hist": 0.2699,
+        "bb_upper": 104.8968,
+        "bb_mid": 98.8475,
+        "bb_lower": 92.7982,
+        "atr": 4.2835,
+        "ma50": 101.9912,
         "ma200": NaN,
-        "price": 100.92,
-        "vol_ratio": 0.3,
+        "price": 99.28,
+        "vol_ratio": 0.39,
         "above_ma50": false,
         "above_ma200": null
       },
@@ -115,7 +114,7 @@
         "bearish_divergence": false,
         "bb_touch": "none",
         "volume_climax": false,
-        "near_support": false,
+        "near_support": true,
         "near_resistance": false,
         "in_fib_zone": false
       },
