@@ -1,50 +1,50 @@
 {
   "ticker": "AMGN",
   "market": "US",
-  "last_updated": "2026-12-31T10:01:03Z",
+  "last_updated": "2026-12-31T21:09:41Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
-      "signal": "WATCH",
-      "score": 31.0,
-      "reason": "Depressed score (31.0) but not at confirmed range high | Bearish divergence detected | Candle: bearish_engulfing (bearish)",
+      "signal": "HOLD",
+      "score": 40.0,
+      "reason": "Neutral zone (40.0) | Bearish divergence detected",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 10.0,
-        "candle_pattern": 10.0,
+        "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 30.0
+        "sr_fib": 50.0
       },
       "indicators": {
-        "rsi": 52.8601,
-        "stoch_k": 60.1347,
-        "stoch_d": 58.1372,
-        "macd": 3.4588,
-        "macd_signal": 4.325,
-        "macd_hist": -0.8661,
-        "bb_upper": 486.2054,
-        "bb_mid": 474.9295,
-        "bb_lower": 463.6536,
-        "atr": 9.6082,
-        "ma50": 463.3706,
-        "ma200": 392.5544,
-        "price": 472.89,
-        "vol_ratio": 0.65,
+        "rsi": 50.7368,
+        "stoch_k": 58.7799,
+        "stoch_d": 59.3539,
+        "macd": 2.9734,
+        "macd_signal": 4.0547,
+        "macd_hist": -1.0812,
+        "bb_upper": 485.2034,
+        "bb_mid": 474.326,
+        "bb_lower": 463.4486,
+        "atr": 9.2751,
+        "ma50": 464.0488,
+        "ma200": 393.1346,
+        "price": 470.33,
+        "vol_ratio": 0.64,
         "above_ma50": true,
         "above_ma200": true
       },
       "patterns": {
         "candle": {
-          "name": "bearish_engulfing",
-          "direction": "bearish"
+          "name": null,
+          "direction": null
         },
         "bullish_divergence": false,
         "bearish_divergence": true,
         "bb_touch": "none",
         "volume_climax": false,
         "near_support": false,
-        "near_resistance": true,
+        "near_resistance": false,
         "in_fib_zone": false
       },
       "trade_levels": {
@@ -76,39 +76,39 @@
       }
     },
     "weekly": {
-      "signal": "WATCH",
-      "score": 35.2,
-      "reason": "Depressed score (35.2) but not at confirmed range high | Bearish divergence detected",
+      "signal": "PEAK",
+      "score": 29.5,
+      "reason": "Low confluence score (29.5) at range high | Bearish divergence detected | Candle: bearish_engulfing (bearish)",
       "components": {
-        "rsi_stoch": 41.2,
+        "rsi_stoch": 42.3,
         "divergence": 10.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
         "sr_fib": 30.0
       },
       "indicators": {
-        "rsi": 62.6572,
-        "stoch_k": 87.0714,
-        "stoch_d": 88.5688,
-        "macd": 27.5457,
-        "macd_signal": 26.5745,
-        "macd_hist": 0.9712,
-        "bb_upper": 506.3591,
-        "bb_mid": 441.4316,
-        "bb_lower": 376.5042,
-        "atr": 23.8684,
-        "ma50": 388.898,
+        "rsi": 61.7956,
+        "stoch_k": 86.1712,
+        "stoch_d": 88.2687,
+        "macd": 27.3415,
+        "macd_signal": 26.5336,
+        "macd_hist": 0.8078,
+        "bb_upper": 505.9796,
+        "bb_mid": 441.3036,
+        "bb_lower": 376.6277,
+        "atr": 24.1031,
+        "ma50": 388.8468,
         "ma200": NaN,
-        "price": 472.89,
-        "vol_ratio": 0.35,
+        "price": 470.33,
+        "vol_ratio": 0.46,
         "above_ma50": true,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "bearish_engulfing",
+          "direction": "bearish"
         },
         "bullish_divergence": false,
         "bearish_divergence": true,
@@ -119,14 +119,14 @@
         "in_fib_zone": false
       },
       "trade_levels": {
-        "entry": null,
-        "stop_loss": null,
-        "tp1": null,
-        "tp2": null,
-        "tp3": null,
-        "risk": null,
-        "rr_ratio": null,
-        "trailing_stop": null,
+        "entry": 470.33,
+        "stop_loss": 506.48,
+        "tp1": 434.18,
+        "tp2": 398.03,
+        "tp3": 431.93,
+        "risk": 36.15,
+        "rr_ratio": "1:1.0 / 1:2.0 / 1:1.1",
+        "trailing_stop": 530.59,
         "trailing_k": 2.5
       },
       "support_levels": [

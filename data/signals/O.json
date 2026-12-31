@@ -1,37 +1,37 @@
 {
   "ticker": "O",
   "market": "US",
-  "last_updated": "2026-12-31T10:01:12Z",
+  "last_updated": "2026-12-31T21:09:49Z",
   "data_stale": false,
   "timeframes": {
     "daily": {
       "signal": "HOLD",
-      "score": 40.0,
-      "reason": "Neutral zone (40.0) | Bearish divergence detected",
+      "score": 45.2,
+      "reason": "Neutral zone (45.2) | Bearish divergence detected",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 10.0,
         "candle_pattern": 50.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 50.0
+        "sr_fib": 85.0
       },
       "indicators": {
-        "rsi": 50.1056,
-        "stoch_k": 73.0324,
-        "stoch_d": 74.9394,
-        "macd": 0.2437,
-        "macd_signal": 0.2297,
-        "macd_hist": 0.014,
-        "bb_upper": 60.4289,
-        "bb_mid": 59.1105,
-        "bb_lower": 57.7921,
-        "atr": 0.8113,
-        "ma50": 58.4012,
-        "ma200": 59.4666,
-        "price": 58.91,
-        "vol_ratio": 0.8,
-        "above_ma50": true,
+        "rsi": 41.8979,
+        "stoch_k": 45.081,
+        "stoch_d": 66.2946,
+        "macd": 0.1079,
+        "macd_signal": 0.2054,
+        "macd_hist": -0.0974,
+        "bb_upper": 60.4859,
+        "bb_mid": 59.0277,
+        "bb_lower": 57.5696,
+        "atr": 0.8458,
+        "ma50": 58.4385,
+        "ma200": 59.4472,
+        "price": 57.685,
+        "vol_ratio": 0.65,
+        "above_ma50": false,
         "above_ma200": false
       },
       "patterns": {
@@ -43,9 +43,9 @@
         "bearish_divergence": true,
         "bb_touch": "none",
         "volume_climax": false,
-        "near_support": false,
+        "near_support": true,
         "near_resistance": false,
-        "in_fib_zone": false
+        "in_fib_zone": true
       },
       "trade_levels": {
         "entry": null,
@@ -64,7 +64,7 @@
         57.22
       ],
       "resistance_levels": [
-        60.24,
+        60.26,
         56.57,
         62.24
       ],
@@ -79,47 +79,47 @@
       }
     },
     "weekly": {
-      "signal": "HOLD",
-      "score": 43.0,
-      "reason": "Neutral zone (43.0) | Bearish divergence detected",
+      "signal": "WATCH",
+      "score": 36.2,
+      "reason": "Depressed score (36.2) but not at confirmed range high | Bearish divergence detected | Candle: bearish_engulfing (bearish)",
       "components": {
         "rsi_stoch": 50.0,
         "divergence": 10.0,
-        "candle_pattern": 50.0,
+        "candle_pattern": 10.0,
         "bb_touch": 50.0,
         "volume_climax": 50.0,
-        "sr_fib": 70.0
+        "sr_fib": 65.0
       },
       "indicators": {
-        "rsi": 50.5694,
-        "stoch_k": 77.5256,
-        "stoch_d": 77.3123,
-        "macd": -0.0748,
-        "macd_signal": -0.3533,
-        "macd_hist": 0.2785,
-        "bb_upper": 62.6723,
-        "bb_mid": 57.9593,
-        "bb_lower": 53.2464,
-        "atr": 2.1967,
-        "ma50": 59.8477,
+        "rsi": 46.9148,
+        "stoch_k": 72.529,
+        "stoch_d": 75.6468,
+        "macd": -0.1725,
+        "macd_signal": -0.3728,
+        "macd_hist": 0.2003,
+        "bb_upper": 62.5908,
+        "bb_mid": 57.8981,
+        "bb_lower": 53.2054,
+        "atr": 2.2885,
+        "ma50": 59.8232,
         "ma200": NaN,
-        "price": 58.91,
-        "vol_ratio": 0.33,
+        "price": 57.685,
+        "vol_ratio": 0.43,
         "above_ma50": false,
         "above_ma200": null
       },
       "patterns": {
         "candle": {
-          "name": null,
-          "direction": null
+          "name": "bearish_engulfing",
+          "direction": "bearish"
         },
         "bullish_divergence": false,
         "bearish_divergence": true,
         "bb_touch": "none",
         "volume_climax": false,
         "near_support": true,
-        "near_resistance": false,
-        "in_fib_zone": false
+        "near_resistance": true,
+        "in_fib_zone": true
       },
       "trade_levels": {
         "entry": null,
@@ -138,7 +138,7 @@
       ],
       "resistance_levels": [
         55.56,
-        65.45
+        63.69
       ],
       "fib_levels": {
         "0.0": 65.63,
